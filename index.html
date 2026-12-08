@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Цифровая выставка с галереей экспонатов и хронологиями женских и мужских силуэтов.">
+  <title>Мир высокой моды</title>
+  <link rel="icon" href="assets/monogram.png" type="image/png">
+  <script src="js/theme-start.js"></script>
+  <link rel="stylesheet" href="css/main.css">
+  <script defer src="js/start.js"></script>
+</head>
+<body data-page="index">
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="masthead">
+    <div class="wrap masthead__inside">
+      <a class="brand" href="index.html" aria-label="Мир высокой моды, главная"><span class="brand__monogram" aria-hidden="true">М</span><span class="brand__title">Мир высокой<br>моды</span></a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" data-menu-toggle>Меню</button>
+      <nav class="site-nav" id="site-nav" aria-label="Главная навигация"><a href="index.html" aria-current="page">Выставка</a><a href="history.html">История</a><a href="houses.html">Дома моды</a><a href="atelier.html">Ателье</a><a href="archive.html">Архив</a><a href="news.html">Новости</a></nav>
+      <div class="masthead__tools">
+        <button class="theme-toggle" type="button" aria-label="Тёмная тема" aria-pressed="false" data-theme-toggle><span class="theme-toggle__symbol" aria-hidden="true"></span><span data-theme-label>Тёмная</span></button>
+        <a class="saved-link" href="collection.html" >Подборка<span class="saved-link__count" hidden data-saved-count>0</span></a>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+<section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero__copy">
+        <p class="eyebrow">Цифровая выставка</p>
+        <h1 id="hero-title">Мир высокой<br>моды</h1>
+        <p class="hero__lead">От придворного костюма до современных коллекций. Проследите, как крой менял линию плеч, посадку и объём одежды, и рассмотрите детали сохранившихся вещей.</p>
+        <div class="page-actions">
+          <a class="button" href="#mens-timeline">Мужские силуэты <span aria-hidden="true">↓</span></a>
+          <a class="button button--outline" href="#womens-timeline">Женские силуэты <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="archive.html">Открыть архив <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <section class="showcase" data-showcase aria-label="Галерея экспонатов">
+      <div class="showcase__frame">
+        <div class="showcase__track" id="exhibit-showcase" data-showcase-track tabindex="0" aria-label="Образы высокой моды"><figure class="hero__figure showcase__slide showcase__slide--cover" data-showcase-slide>
+          <img src="assets/img/worth-hero.webp" width="930" height="1200" alt="Вечернее платье House of Worth" decoding="async" fetchpriority="high">
+          <figcaption><span>House of Worth · 1898–1900</span><a href="archive.html#worth-evening" aria-label="Об экспонате Вечернее платье Worth">Об экспонате <span aria-hidden="true">↗</span></a></figcaption>
+        </figure><figure class="hero__figure showcase__slide" data-showcase-slide>
+          <img src="assets/img/mens-tailcoat.webp" width="693" height="900" alt="Шёлковый фрак с жилетом и длинными брюками, Великобритания" decoding="async" loading="lazy">
+          <figcaption><span>Шёлковый фрак с жилетом и длинными брюками, Великобритания · около 1833</span><a href="archive.html#mens-tailcoat" aria-label="Об экспонате Шёлковый фрак с жилетом и длинными брюками, Великобритания">Об экспонате <span aria-hidden="true">↗</span></a></figcaption>
+        </figure><figure class="hero__figure showcase__slide" data-showcase-slide>
+          <img src="assets/img/dior-bar.webp" width="500" height="889" alt="Костюм Bar, Christian Dior" decoding="async" loading="lazy">
+          <figcaption><span>Костюм Bar, Dior · 1947</span><a href="archive.html#dior-bar" aria-label="Об экспонате Костюм Bar, Dior">Об экспонате <span aria-hidden="true">↗</span></a></figcaption>
+        </figure><figure class="hero__figure showcase__slide" data-showcase-slide>
+          <img src="assets/img/women-catherine-1724.webp" width="811" height="1000" alt="Вишнёвое коронационное платье Екатерины I, экспозиция Оружейной палаты" decoding="async" loading="lazy">
+          <figcaption><span>Коронационное платье Екатерины I · 1724</span><a href="archive.html#catherine-coronation-1724" aria-label="Об экспонате Коронационное платье Екатерины I">Об экспонате <span aria-hidden="true">↗</span></a></figcaption>
+        </figure><figure class="hero__figure showcase__slide" data-showcase-slide>
+          <img src="assets/img/women-robe-francaise.webp" width="913" height="1200" alt="Придворное платье французского типа, Великобритания, около 1750 года" decoding="async" loading="lazy">
+          <figcaption><span>Придворное платье французского типа · около 1750</span><a href="archive.html#women-robe-francaise" aria-label="Об экспонате Придворное платье французского типа">Об экспонате <span aria-hidden="true">↗</span></a></figcaption>
+        </figure><figure class="hero__figure showcase__slide" data-showcase-slide>
+          <img src="assets/img/women-worth-1872.webp" width="924" height="1200" alt="Бальное платье Чарльза Фредерика Уорта" decoding="async" loading="lazy">
+          <figcaption><span>Бальное платье Чарльза Фредерика Уорта · около 1872</span><a href="archive.html#women-worth-1872" aria-label="Об экспонате Бальное платье Чарльза Фредерика Уорта">Об экспонате <span aria-hidden="true">↗</span></a></figcaption>
+        </figure><figure class="hero__figure showcase__slide" data-showcase-slide>
+          <img src="assets/img/chanel-1926.webp" width="330" height="601" alt="Вечернее платье Габриэль Шанель с синей бахромой" decoding="async" loading="lazy">
+          <figcaption><span>Синее платье Chanel с бахромой · 1926</span><a href="archive.html#chanel-fringe" aria-label="Об экспонате Синее платье Chanel с бахромой">Об экспонате <span aria-hidden="true">↗</span></a></figcaption>
+        </figure><figure class="hero__figure showcase__slide" data-showcase-slide>
+          <img src="assets/img/mens-cole.webp" width="486" height="900" alt="Вечерний фрак Нэта Кинга Коула от Sy Devore" decoding="async" loading="lazy">
+          <figcaption><span>Вечерний фрак Нэта Кинга Коула от Sy Devore · 30 сентября 1957</span><a href="archive.html#mens-cole" aria-label="Об экспонате Вечерний фрак Нэта Кинга Коула от Sy Devore">Об экспонате <span aria-hidden="true">↗</span></a></figcaption>
+        </figure><figure class="hero__figure showcase__slide" data-showcase-slide>
+          <img src="assets/img/women-mondrian-1965.webp" width="857" height="1200" alt="Платье Mondrian, Yves Saint Laurent" decoding="async" loading="lazy">
+          <figcaption><span>Платье Mondrian, Yves Saint Laurent · 1965</span><a href="archive.html#women-mondrian-1965" aria-label="Об экспонате Платье Mondrian, Yves Saint Laurent">Об экспонате <span aria-hidden="true">↗</span></a></figcaption>
+        </figure><figure class="hero__figure showcase__slide" data-showcase-slide>
+          <img src="assets/img/mens-herbert-1974.webp" width="366" height="980" alt="Жёлтый шерстяной костюм Виктора Герберта в экспозиции V&amp;A" decoding="async" loading="lazy">
+          <figcaption><span>Костюм Виктора Герберта · 1974 год</span><a href="archive.html#mens-herbert-1974" aria-label="Об экспонате Костюм Виктора Герберта">Об экспонате <span aria-hidden="true">↗</span></a></figcaption>
+        </figure><figure class="hero__figure showcase__slide" data-showcase-slide>
+          <img src="assets/img/women-givenchy-1997.webp" width="634" height="940" alt="Платье-пальто Givenchy Haute Couture" decoding="async" loading="lazy">
+          <figcaption><span>Платье-пальто Givenchy Haute Couture · осень–зима 1997/98</span><a href="archive.html#women-givenchy-1997" aria-label="Об экспонате Платье-пальто Givenchy Haute Couture">Об экспонате <span aria-hidden="true">↗</span></a></figcaption>
+        </figure><figure class="hero__figure showcase__slide" data-showcase-slide>
+          <img src="assets/img/women-mcqueen-2010.webp" width="715" height="1200" alt="Платье Plato’s Atlantis, Alexander McQueen" decoding="async" loading="lazy">
+          <figcaption><span>Платье Plato’s Atlantis, Alexander McQueen · весна–лето 2010</span><a href="archive.html#women-mcqueen-2010" aria-label="Об экспонате Платье Plato’s Atlantis, Alexander McQueen">Об экспонате <span aria-hidden="true">↗</span></a></figcaption>
+        </figure><figure class="hero__figure showcase__slide" data-showcase-slide>
+          <img src="assets/img/mens-walter.webp" width="500" height="667" alt="Мужской жакет Вальтера ван Бейрендонка" decoding="async" loading="lazy">
+          <figcaption><span>Мужской жакет Вальтера ван Бейрендонка · 2017</span><a href="archive.html#mens-walter" aria-label="Об экспонате Мужской жакет Вальтера ван Бейрендонка">Об экспонате <span aria-hidden="true">↗</span></a></figcaption>
+        </figure><figure class="hero__figure showcase__slide" data-showcase-slide>
+          <img src="assets/img/iris-syntopia.webp" width="500" height="889" alt="Syntopia, образ № 7, Ирис ван Херпен" decoding="async" loading="lazy">
+          <figcaption><span>Syntopia, образ № 7 · осень–зима 2018/19</span><a href="archive.html#iris-syntopia" aria-label="Об экспонате Syntopia, образ № 7">Об экспонате <span aria-hidden="true">↗</span></a></figcaption>
+        </figure><figure class="hero__figure showcase__slide" data-showcase-slide>
+          <img src="assets/img/mens-fashion-2026.webp" width="715" height="1050" alt="Дуэйн Джонсон в индивидуальном фраке Thom Browne, вид со спины" decoding="async" loading="lazy">
+          <figcaption><span>Фрак Thom Browne для Дуэйна Джонсона · 4 мая 2026</span><a href="archive.html#thom-browne-2026" aria-label="Об экспонате Фрак Thom Browne для Дуэйна Джонсона">Об экспонате <span aria-hidden="true">↗</span></a></figcaption>
+        </figure><figure class="hero__figure showcase__slide" data-showcase-slide>
+          <img src="assets/img/dior-jisoo-2026.webp" width="500" height="719" alt="Джису в розовом платье Dior с цветочной вышивкой на Met Gala" decoding="async" loading="lazy">
+          <figcaption><span>Розовое платье Dior для Джису · 4 мая 2026</span><a href="archive.html#dior-jisoo-2026" aria-label="Об экспонате Розовое платье Dior для Джису">Об экспонате <span aria-hidden="true">↗</span></a></figcaption>
+        </figure><figure class="hero__figure showcase__slide" data-showcase-slide>
+          <img src="assets/img/thom-browne-skepta-2026.webp" width="714" height="1050" alt="Skepta в вышитом комбинезоне Thom Browne на Met Gala, вид со спины" decoding="async" loading="lazy">
+          <figcaption><span>Вышитый комбинезон Thom Browne для Skepta · 4 мая 2026</span><a href="archive.html#thom-browne-skepta-2026" aria-label="Об экспонате Вышитый комбинезон Thom Browne для Skepta">Об экспонате <span aria-hidden="true">↗</span></a></figcaption>
+        </figure><figure class="hero__figure showcase__slide" data-showcase-slide>
+          <img src="assets/img/iris-airo-2026.webp" width="776" height="1150" alt="Airo для Эйлин Гу, Iris van Herpen" decoding="async" loading="lazy">
+          <figcaption><span>Airo для Эйлин Гу, Iris van Herpen · 4 мая 2026</span><a href="archive.html#iris-airo-2026" aria-label="Об экспонате Airo для Эйлин Гу, Iris van Herpen">Об экспонате <span aria-hidden="true">↗</span></a></figcaption>
+        </figure><figure class="hero__figure showcase__slide" data-showcase-slide>
+          <img src="assets/img/womens-couture-2026.webp" width="432" height="624" alt="Белла Хадид в платье Schiaparelli Haute Couture в Каннах. Вид сбоку" decoding="async" loading="lazy">
+          <figcaption><span>Платье Schiaparelli Haute Couture для Беллы Хадид · 20 мая 2026</span><a href="archive.html#schiaparelli-2026" aria-label="Об экспонате Платье Schiaparelli Haute Couture для Беллы Хадид">Об экспонате <span aria-hidden="true">↗</span></a></figcaption>
+        </figure></div>
+        <button type="button" class="showcase__arrow showcase__arrow--prev" data-showcase-prev hidden aria-controls="exhibit-showcase" aria-label="Предыдущий образ">←</button>
+        <button type="button" class="showcase__arrow showcase__arrow--next" data-showcase-next hidden aria-controls="exhibit-showcase" aria-label="Следующий образ">→</button>
+      </div>
+      <p class="showcase__status" data-showcase-status role="status" hidden>1 из 19</p>
+    </section>
+    </section>
+    <section class="timeline-section" id="mens-timeline" data-timeline="men" aria-labelledby="mens-timeline-heading">
+    <div class="wrap timeline">
+      <div class="timeline__heading section-heading"><h2 id="mens-timeline-heading">История в мужских силуэтах</h2><p>От придворного кафтана XVIII века до работы современных ателье в 2026 году.</p></div>
+      <div class="timeline__grid">
+        <figure class="timeline__figure">
+          <div class="timeline__media"><img src="assets/img/peter-court.webp" width="900" height="545" alt="Парадный кафтан и камзол Петра I" decoding="async" loading="lazy" data-timeline-image sizes="(max-width: 700px) 90vw, 50vw"></div>
+          <figcaption data-timeline-caption>Парадный кафтан и камзол Петра I · 1724</figcaption>
+        </figure>
+        <div class="timeline__panel">
+          <div class="timeline__story" aria-live="polite" aria-atomic="true">
+            <p class="timeline__date" data-timeline-date>1724</p>
+            <h3 data-timeline-title>Парадный кафтан Петра I</h3>
+            <p data-timeline-description>Кафтан и камзол образуют два слоя разной длины. Серебряная вышивка и орденская звезда выделяются на светлом шёлке и указывают на церемониальное назначение костюма.</p>
+            <p data-timeline-context>Раскрытый кафтан позволяет увидеть внутренний слой ансамбля. Следите за вышивкой у застёжки и по краям, чтобы отличить конструкцию каждой части от общего рисунка отделки.</p>
+            <p class="timeline__material"><strong>Материал</strong> <span data-timeline-material>Шёлковый репс, холст, серебряные нити</span></p>
+          </div>
+          <div class="timeline__links"><a class="text-link" href="archive.html#peter-court" data-timeline-link>Открыть описание экспоната</a><a class="text-link" data-timeline-reference hidden></a></div>
+          <div class="timeline__controls">
+            <label for="mens-timeline-range">Эпоха</label>
+            <input id="mens-timeline-range" type="range" min="0" max="20" value="0" step="0.01" aria-valuetext="1724" data-timeline-range>
+            <div class="timeline__stops" role="group" aria-label="Эпохи"><button type="button" data-timeline-stop aria-label="1724" aria-pressed="true">1724</button><button type="button" data-timeline-stop aria-label="1780–1790" aria-pressed="false">1780-е</button><button type="button" data-timeline-stop aria-label="Около 1820 года" aria-pressed="false">1820</button><button type="button" data-timeline-stop aria-label="Около 1833 года" aria-pressed="false">1833</button><button type="button" data-timeline-stop aria-label="1860-е годы" aria-pressed="false">1860-е</button><button type="button" data-timeline-stop aria-label="1882" aria-pressed="false">1882</button><button type="button" data-timeline-stop aria-label="Рубеж 1900-х годов" aria-pressed="false">1900</button><button type="button" data-timeline-stop aria-label="Около 1910 года" aria-pressed="false">1910</button><button type="button" data-timeline-stop aria-label="1923–1924" aria-pressed="false">1920-е</button><button type="button" data-timeline-stop aria-label="1930–1949" aria-pressed="false">1930-е</button><button type="button" data-timeline-stop aria-label="1940-е годы" aria-pressed="false">1940-е</button><button type="button" data-timeline-stop aria-label="1957" aria-pressed="false">1957</button><button type="button" data-timeline-stop aria-label="1969 год" aria-pressed="false">1969</button><button type="button" data-timeline-stop aria-label="1974 год" aria-pressed="false">1974</button><button type="button" data-timeline-stop aria-label="9 ноября 1985" aria-pressed="false">1985</button><button type="button" data-timeline-stop aria-label="1996 год" aria-pressed="false">1996</button><button type="button" data-timeline-stop aria-label="2000 год" aria-pressed="false">2000</button><button type="button" data-timeline-stop aria-label="2009" aria-pressed="false">2009</button><button type="button" data-timeline-stop aria-label="Весна–лето 2013" aria-pressed="false">2013</button><button type="button" data-timeline-stop aria-label="Осень–зима 2017 года" aria-pressed="false">2017</button><button type="button" data-timeline-stop aria-label="4 мая 2026 года" aria-pressed="false">2026</button></div>
+            <div class="timeline__actions">
+              <button type="button" class="button button--outline" data-timeline-prev aria-label="Предыдущая эпоха" disabled>←</button>
+              <button type="button" class="button button--outline" data-timeline-play aria-pressed="false">Автопоказ</button>
+              <button type="button" class="button button--outline" data-timeline-next aria-label="Следующая эпоха">→</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+    <section class="wrap history-note exhibition-note" aria-labelledby="read-silhouette-title">
+      <h2 id="read-silhouette-title">Как читать силуэт</h2>
+      <div>
+        <p>Начните с плеч, талии и длины вещи. У фрака короткий перед открывает линию жилета, а фалды продлевают силуэт сзади. У жакета Bar прилегающая талия и округлые бёдра подготавливают переход к объёмной юбке. На обоих примерах крой подсказывает, куда смотреть.</p>
+        <p>Затем рассмотрите ткань. Атлас отражает свет на лацкане, плотная шерсть держит линию, а прозрачный слой позволяет увидеть конструкцию под ним. В карточках архива есть объяснения к каждому экспонату. <a class="text-link" href="archive.html#garment-guide">Чем отличаются виды одежды</a>.</p>
+      </div>
+    </section>
+    <section class="timeline-section" id="womens-timeline" data-timeline="women" aria-labelledby="womens-timeline-heading">
+    <div class="wrap timeline">
+      <div class="timeline__heading section-heading"><h2 id="womens-timeline-heading">История в женских силуэтах</h2><p>От придворного платья XVIII века до вечернего образа haute couture 2026 года.</p></div>
+      <div class="timeline__grid">
+        <figure class="timeline__figure">
+          <div class="timeline__media"><img src="assets/img/women-catherine-1724.webp" width="811" height="1000" alt="Вишнёвое коронационное платье Екатерины I, экспозиция Оружейной палаты" decoding="async" loading="lazy" data-timeline-image sizes="(max-width: 700px) 90vw, 50vw"></div>
+          <figcaption data-timeline-caption>Коронационное платье Екатерины I · 1724</figcaption>
+        </figure>
+        <div class="timeline__panel">
+          <div class="timeline__story" aria-live="polite" aria-atomic="true">
+            <p class="timeline__date" data-timeline-date>1724 год</p>
+            <h3 data-timeline-title>Коронационный силуэт Екатерины I</h3>
+            <p data-timeline-description>Для коронации в Московском Кремле Екатерина I надела платье из вишнёвого шёлка. Жёсткий корсаж держит верх, каркас расширяет юбку, а шлейф длиной 3,5 метра продолжает силуэт сзади.</p>
+            <p data-timeline-context>Серебряная вышивка на юбке изображает букеты и фонтаны. Сопоставьте эту широкую форму с кафтаном Петра I того же года. У обоих нарядов вышивка выделяет форму, но объём задаёт разная конструкция.</p>
+            <p class="timeline__material"><strong>Материал</strong> <span data-timeline-material>Вишнёвый шёлк, канитель, серебряные, льняные и шёлковые нити</span></p>
+          </div>
+          <div class="timeline__links"><a class="text-link" href="archive.html#catherine-coronation-1724" data-timeline-link>Открыть описание экспоната</a><a class="text-link" data-timeline-reference href="https://kreml.ru/ru/masterpieces/koronacionnoe-plate-imperatricy-ekateriny-i">Платье Екатерины I в Музеях Московского Кремля</a></div>
+          <div class="timeline__controls">
+            <label for="womens-timeline-range">Эпоха</label>
+            <input id="womens-timeline-range" type="range" min="0" max="19" value="0" step="0.01" aria-valuetext="1724 год" data-timeline-range>
+            <div class="timeline__stops" role="group" aria-label="Эпохи"><button type="button" data-timeline-stop aria-label="1724 год" aria-pressed="true">1724</button><button type="button" data-timeline-stop aria-label="около 1730" aria-pressed="false">1730</button><button type="button" data-timeline-stop aria-label="Около 1750" aria-pressed="false">1750</button><button type="button" data-timeline-stop aria-label="1810–1812" aria-pressed="false">1810</button><button type="button" data-timeline-stop aria-label="около 1835" aria-pressed="false">1835</button><button type="button" data-timeline-stop aria-label="около 1865" aria-pressed="false">1865</button><button type="button" data-timeline-stop aria-label="около 1872" aria-pressed="false">1872</button><button type="button" data-timeline-stop aria-label="1898–1900" aria-pressed="false">1898</button><button type="button" data-timeline-stop aria-label="1926" aria-pressed="false">1926</button><button type="button" data-timeline-stop aria-label="около 1942" aria-pressed="false">1942</button><button type="button" data-timeline-stop aria-label="1947" aria-pressed="false">1947</button><button type="button" data-timeline-stop aria-label="1957" aria-pressed="false">1957</button><button type="button" data-timeline-stop aria-label="1965" aria-pressed="false">1965</button><button type="button" data-timeline-stop aria-label="1976" aria-pressed="false">1976</button><button type="button" data-timeline-stop aria-label="Около 1982" aria-pressed="false">1982</button><button type="button" data-timeline-stop aria-label="осень–зима 1997/98" aria-pressed="false">1997</button><button type="button" data-timeline-stop aria-label="осень–зима 2000/01" aria-pressed="false">2000</button><button type="button" data-timeline-stop aria-label="весна–лето 2010" aria-pressed="false">2010</button><button type="button" data-timeline-stop aria-label="2018–2019" aria-pressed="false">2018</button><button type="button" data-timeline-stop aria-label="20 мая 2026 года" aria-pressed="false">2026</button></div>
+            <div class="timeline__actions">
+              <button type="button" class="button button--outline" data-timeline-prev aria-label="Предыдущая эпоха" disabled>←</button>
+              <button type="button" class="button button--outline" data-timeline-play aria-pressed="false">Автопоказ</button>
+              <button type="button" class="button button--outline" data-timeline-next aria-label="Следующая эпоха">→</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+    <section class="section wrap" aria-labelledby="routes-title">
+      <div class="section-heading"><h2 id="routes-title">Продолжить выставку</h2><a class="text-link" href="news.html">Новости высокой моды <span aria-hidden="true">↗</span></a></div>
+      <div class="editorial-grid route-grid">
+        <article class="route-card surface-card">
+          <img src="assets/img/chanel-1926.webp" width="330" height="601" alt="Вечернее платье Габриэль Шанель с синей бахромой" decoding="async" loading="lazy">
+          <div class="card-copy"><h3><a href="history.html#fashion-history">История высокой моды <span aria-hidden="true">↗</span></a></h3><p>Силуэты, ткани и создатели моды с XVII века до 2026 года.</p></div>
+        </article>
+        <article class="route-card surface-card">
+          <img src="assets/img/dior-bar.webp" width="500" height="889" alt="Костюм Bar, Christian Dior" decoding="async" loading="lazy">
+          <div class="card-copy"><h3><a href="houses.html">Дома моды <span aria-hidden="true">↗</span></a></h3><p>Шесть домов и их знаковые силуэты.</p></div>
+        </article>
+        <article class="route-card surface-card">
+          <img src="assets/img/fabric-chiffon.webp" width="900" height="900" alt="Крупный план шёлкового шифона Givenchy" decoding="async" loading="lazy">
+          <div class="card-copy"><h3><a href="atelier.html">Внутри ателье <span aria-hidden="true">↗</span></a></h3><p>Лекала, примерка, ткани и отделка.</p></div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer__inside">
+      <div><a class="footer__brand" href="index.html">Мир высокой моды</a><p>Учебная цифровая выставка о кутюре.</p></div>
+      <nav aria-label="Разделы сайта"><a href="index.html" aria-current="page">Выставка</a><a href="history.html">История</a><a href="houses.html">Дома моды</a><a href="atelier.html">Ателье</a><a href="archive.html">Архив</a><a href="news.html">Новости</a><a href="collection.html">Подборка</a><a href="sources.html">О проекте</a><a href="sources.html#image-credits">Авторы изображений</a></nav>
+    </div>
+  </footer>
+  <p class="visually-hidden" role="status" data-site-status></p>
+  <dialog class="exhibit-dialog" aria-labelledby="dialog-title" data-exhibit-dialog>
+    <form method="dialog" class="exhibit-dialog__close"><button type="submit" class="button button--outline" autofocus>Закрыть</button></form>
+    <div class="exhibit-dialog__grid">
+      <figure><img src="assets/monogram.png" alt="" sizes="(max-width: 640px) 90vw, 35vw"><div class="exhibit-dialog__views" hidden data-dialog-views aria-label="Ракурсы экспоната"></div></figure>
+      <div class="exhibit-dialog__copy">
+        <p class="eyebrow" data-dialog-era></p><h2 id="dialog-title" data-dialog-title></h2>
+        <p class="exhibit-dialog__material" data-dialog-material></p>
+        <div class="exhibit-dialog__notes">
+          <div><h3>Эпоха и назначение</h3><p data-dialog-context></p></div>
+          <div><h3>Крой и материалы</h3><p data-dialog-construction></p></div>
+          <div><h3>Что рассмотреть</h3><p data-dialog-detail></p></div>
+        </div>
+        <p class="muted" data-dialog-credit></p>
+        <div class="card-actions"><a class="text-link" data-dialog-source>Источник фотографии</a><a class="text-link" data-dialog-reference hidden></a><a class="text-link" data-dialog-anatomy hidden>Разобрать крой в «Анатомии одежды»</a><button type="button" class="button button--outline" data-save aria-pressed="false">Сохранить</button></div>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

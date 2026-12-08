@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Личная подборка сохранённых экспонатов.">
+  <title>Подборка — Мир высокой моды</title>
+  <link rel="icon" href="assets/monogram.png" type="image/png">
+  <script src="js/theme-start.js"></script>
+  <link rel="stylesheet" href="css/main.css">
+  <script defer src="js/start.js"></script>
+</head>
+<body data-page="collection">
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="masthead">
+    <div class="wrap masthead__inside">
+      <a class="brand" href="index.html" aria-label="Мир высокой моды, главная"><span class="brand__monogram" aria-hidden="true">М</span><span class="brand__title">Мир высокой<br>моды</span></a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" data-menu-toggle>Меню</button>
+      <nav class="site-nav" id="site-nav" aria-label="Главная навигация"><a href="index.html">Выставка</a><a href="history.html">История</a><a href="houses.html">Дома моды</a><a href="atelier.html">Ателье</a><a href="archive.html">Архив</a><a href="news.html">Новости</a></nav>
+      <div class="masthead__tools">
+        <button class="theme-toggle" type="button" aria-label="Тёмная тема" aria-pressed="false" data-theme-toggle><span class="theme-toggle__symbol" aria-hidden="true"></span><span data-theme-label>Тёмная</span></button>
+        <a class="saved-link" href="collection.html" aria-current="page">Подборка<span class="saved-link__count" hidden data-saved-count>0</span></a>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+<section class="page-intro wrap" aria-labelledby="page-title">
+    
+    <h1 id="page-title">Моя подборка</h1>
+    <p>Соберите свою выставку из экспонатов разных эпох. Подборка хранится в этом браузере.</p>
+  </section>
+    <section class="section wrap" aria-label="Сохранённые экспонаты">
+      <div class="editorial-grid exhibit-grid" data-saved-list></div>
+      <div class="empty-state" data-saved-empty>
+        <h2>Пока здесь пусто</h2><p>Откройте архив и нажмите «Сохранить» у понравившейся вещи.</p>
+        <a class="button" href="archive.html">Перейти в архив</a>
+      </div>
+      <template data-saved-template>
+        <article class="exhibit-card surface-card">
+          <button type="button" class="exhibit-card__image" aria-label="Рассмотреть экспонат" data-open-exhibit><img src="assets/monogram.png" alt="" loading="lazy" decoding="async"></button>
+          <div class="card-copy"><p class="eyebrow" data-date></p><h2 data-title></h2>
+          <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit>Детали</button><button type="button" class="button button--outline" data-save data-remove>Удалить</button></div></div>
+        </article>
+      </template>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer__inside">
+      <div><a class="footer__brand" href="index.html">Мир высокой моды</a><p>Учебная цифровая выставка о кутюре.</p></div>
+      <nav aria-label="Разделы сайта"><a href="index.html">Выставка</a><a href="history.html">История</a><a href="houses.html">Дома моды</a><a href="atelier.html">Ателье</a><a href="archive.html">Архив</a><a href="news.html">Новости</a><a href="collection.html" aria-current="page">Подборка</a><a href="sources.html">О проекте</a><a href="sources.html#image-credits">Авторы изображений</a></nav>
+    </div>
+  </footer>
+  <p class="visually-hidden" role="status" data-site-status></p>
+  <dialog class="exhibit-dialog" aria-labelledby="dialog-title" data-exhibit-dialog>
+    <form method="dialog" class="exhibit-dialog__close"><button type="submit" class="button button--outline" autofocus>Закрыть</button></form>
+    <div class="exhibit-dialog__grid">
+      <figure><img src="assets/monogram.png" alt="" sizes="(max-width: 640px) 90vw, 35vw"><div class="exhibit-dialog__views" hidden data-dialog-views aria-label="Ракурсы экспоната"></div></figure>
+      <div class="exhibit-dialog__copy">
+        <p class="eyebrow" data-dialog-era></p><h2 id="dialog-title" data-dialog-title></h2>
+        <p class="exhibit-dialog__material" data-dialog-material></p>
+        <div class="exhibit-dialog__notes">
+          <div><h3>Эпоха и назначение</h3><p data-dialog-context></p></div>
+          <div><h3>Крой и материалы</h3><p data-dialog-construction></p></div>
+          <div><h3>Что рассмотреть</h3><p data-dialog-detail></p></div>
+        </div>
+        <p class="muted" data-dialog-credit></p>
+        <div class="card-actions"><a class="text-link" data-dialog-source>Источник фотографии</a><a class="text-link" data-dialog-reference hidden></a><a class="text-link" data-dialog-anatomy hidden>Разобрать крой в «Анатомии одежды»</a><button type="button" class="button button--outline" data-save aria-pressed="false">Сохранить</button></div>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

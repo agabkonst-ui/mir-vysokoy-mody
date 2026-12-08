@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Новости высокой моды: показы haute couture, выставки и календарь событий с первоисточниками.">
+  <title>Новости — Мир высокой моды</title>
+  <link rel="icon" href="assets/monogram.png" type="image/png">
+  <script src="js/theme-start.js"></script>
+  <link rel="stylesheet" href="css/main.css">
+  <script defer src="js/start.js"></script>
+</head>
+<body data-page="news">
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="masthead">
+    <div class="wrap masthead__inside">
+      <a class="brand" href="index.html" aria-label="Мир высокой моды, главная"><span class="brand__monogram" aria-hidden="true">М</span><span class="brand__title">Мир высокой<br>моды</span></a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" data-menu-toggle>Меню</button>
+      <nav class="site-nav" id="site-nav" aria-label="Главная навигация"><a href="index.html">Выставка</a><a href="history.html">История</a><a href="houses.html">Дома моды</a><a href="atelier.html">Ателье</a><a href="archive.html">Архив</a><a href="news.html" aria-current="page">Новости</a></nav>
+      <div class="masthead__tools">
+        <button class="theme-toggle" type="button" aria-label="Тёмная тема" aria-pressed="false" data-theme-toggle><span class="theme-toggle__symbol" aria-hidden="true"></span><span data-theme-label>Тёмная</span></button>
+        <a class="saved-link" href="collection.html" >Подборка<span class="saved-link__count" hidden data-saved-count>0</span></a>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+<section class="page-intro news-intro wrap" aria-labelledby="news-title">
+  <p class="eyebrow">Обновлено <time datetime="2026-12-06">6 декабря 2026 года</time></p>
+  <h1 id="news-title">Новости высокой моды</h1>
+  <p>Показы, выставки и даты Недели высокой моды со ссылками на коллекции, видео и музейные программы.</p>
+</section>
+
+<section class="wrap section news" aria-labelledby="news-feed-title" data-news>
+  <h2 id="news-feed-title" class="visually-hidden">Лента событий</h2>
+  <div class="news__toolbar" data-news-filters hidden>
+    <div class="page-actions" role="group" aria-label="Фильтр по теме">
+      <button class="button button--outline" type="button" data-news-filter="all" aria-pressed="true" aria-controls="news-feed">Все события</button>
+      <button class="button button--outline" type="button" data-news-filter="show" aria-pressed="false" aria-controls="news-feed">Показы</button>
+      <button class="button button--outline" type="button" data-news-filter="exhibition" aria-pressed="false" aria-controls="news-feed">Выставки</button>
+      <button class="button button--outline" type="button" data-news-filter="calendar" aria-pressed="false" aria-controls="news-feed">Календарь</button>
+    </div>
+    <p data-news-count role="status" aria-atomic="true"></p>
+  </div>
+  <div class="editorial-grid news-grid" id="news-feed">
+    <article class="surface-card news-card news-card--featured" id="galliera-volume" data-news-item="exhibition">
+      <div class="card-copy">
+        <p class="eyebrow">Выставка · предстоящее открытие</p>
+        <p><time datetime="2026-12-12">12 декабря 2026</time> — <time datetime="2027-10-17">17 октября 2027</time> · Париж</p>
+        <h3>Как создают объём в одежде</h3>
+        <p>В Palais Galliera готовят выставку о том, как крой, драпировка и трикотаж меняют силуэт. Среди примеров — мужской сюртук XIX века и драпировки Мадам Гре. Посетители проследят путь от эскиза к готовой вещи.</p>
+        <div class="card-actions">
+          <a class="text-link" href="https://www.palaisgalliera.paris.fr/en/exhibitions/crafting-volume-embodying-fashion">Анонс выставки Palais Galliera</a>
+          <a class="text-link" href="atelier.html">Этапы работы ателье</a>
+        </div>
+      </div>
+      <figure class="news-card__figure">
+        <img src="assets/img/news-galliera-gres.webp" width="1050" height="788" alt="Внутренняя конструкция красного коктейльного платья Grès" decoding="async" loading="lazy">
+        <figcaption>Конструкция коктейльного платья Grès, 1961. Paris Musées / Palais Galliera, CC0.</figcaption>
+      </figure>
+    </article>
+    <article class="surface-card news-card" id="paris-2027" data-news-item="calendar">
+      <div class="card-copy">
+        <p class="eyebrow">Календарь · по данным FHCM</p>
+        <p><time datetime="2027-01-25">25</time>–<time datetime="2027-01-28">28 января 2027</time> · Париж</p>
+        <h3>Январская Неделя высокой моды</h3>
+        <p>Французская федерация высокой моды (FHCM) опубликовала даты показов коллекций сезона весна–лето 2027. В её календаре также есть даты июльской недели кутюра.</p>
+        <div class="card-actions">
+          <a class="text-link" href="https://www.fhcm.paris/en/upcoming-seasons-and-previous-editions">Предстоящие недели кутюра у FHCM</a>
+        </div>
+      </div>
+    </article>
+    <article class="surface-card news-card" id="paris-couture-mia" data-news-item="exhibition">
+      <div class="card-copy">
+        <p class="eyebrow">Выставка</p>
+        <p><time datetime="2026-10-04">4 октября 2026</time> — <time datetime="2027-01-17">17 января 2027</time> · Миннеаполис</p>
+        <h3>Парижский кутюр в Миннеаполисе</h3>
+        <p>На выставке <i lang="en">Paris Couture</i> собрали более 80 предметов из Palais Galliera. Работы Dior, Баленсиаги, Скиапарелли и Мадам Гре показывают, как менялись крой и силуэт с конца XIX века.</p>
+        <div class="card-actions">
+          <a class="text-link" href="https://new.artsmia.org/exhibition/paris-couture">Выставка и путеводитель музея Mia</a>
+          <a class="text-link" href="history.html">История силуэта</a>
+        </div>
+      </div>
+    </article>
+    <article class="surface-card news-card" id="chanel-aw26" data-news-item="show">
+      <div class="card-copy">
+        <p class="eyebrow">Показ · осень–зима 2026/27</p>
+        <p><time datetime="2026-07-07">7 июля 2026</time> · Париж</p>
+        <h3>Chanel соткала твид с фактурой денима</h3>
+        <p>Для образа по мотивам «Удивительного волшебника из страны Оз» мастерская Lesage соткала синий твид, напоминающий джинсовую ткань. Край жакета отделали жёлтыми перьями, а в пяти пуговицах изобразили разные стадии роста подсолнуха.</p>
+        <div class="card-actions">
+          <a class="text-link" href="https://www.chanel.com/us/haute-couture/fall-winter/">Образы и фильмы мастерских Chanel</a>
+          <a class="text-link" href="https://www.fhcm.paris/fr/collection/chanel-haute-couture-automnehiver-2026-2027">Показ Chanel в архиве FHCM</a>
+        </div>
+      </div>
+    </article>
+    <article class="surface-card news-card" id="dior-aw26" data-news-item="show">
+      <div class="card-copy">
+        <p class="eyebrow">Показ · осень–зима 2026/27</p>
+        <p><time datetime="2026-07-06">6 июля 2026</time> · Париж</p>
+        <h3>Dior обращается к скульптуре Линды Бенглис</h3>
+        <p>Отправной точкой для коллекции Джонатана Андерсона стали работы американской художницы Линды Бенглис. Она превращает плоский материал в объём с помощью узлов, складок и формовки. Dior исследует похожий переход от ткани к скульптурному силуэту.</p>
+        <div class="card-actions">
+          <a class="text-link" href="https://www.dior.com/en_at/fashion/womens-fashion/haute-couture-shows/fall-winter-2026-2027-haute-couture-show">Коллекция и материалы ателье Dior</a>
+          <a class="text-link" href="https://www.fhcm.paris/fr/collection/christian-dior-haute-couture-automnehiver-2026-2027">Показ Dior в архиве FHCM</a>
+        </div>
+      </div>
+    </article>
+    <article class="surface-card news-card" id="sonic-starquakes" data-news-item="show">
+      <div class="card-copy">
+        <p class="eyebrow">Показ · осень–зима 2026/27</p>
+        <p><time datetime="2026-07-06">6 июля 2026</time> · Париж</p>
+        <h3>Коллекция Ирис ван Херпен <i lang="en">Sonic Starquakes</i></h3>
+        <p>Коллекцию вдохновили колебания звёзд и формы галактик. Выдувные стеклянные сферы закрепили на прозрачном тюле, а шифон и органзу вручную заложили в складки на каркасах из углеродного волокна.</p>
+        <div class="card-actions">
+          <a class="text-link" href="https://www.irisvanherpen.com/collections/sonic-starquakes/about-19">Материалы и техники коллекции</a>
+          <a class="text-link" href="https://www.irisvanherpen.com/collections/sonic-starquakes/show-video">Видеозапись показа Ирис ван Херпен</a>
+        </div>
+      </div>
+    </article>
+    <article class="surface-card news-card" id="thai-royal-fashion" data-news-item="exhibition">
+      <div class="card-copy">
+        <p class="eyebrow">Выставка · завершилась</p>
+        <p><time datetime="2026-05-13">13 мая</time> — <time datetime="2026-11-01">1 ноября 2026</time> · Париж</p>
+        <h3>Королевский гардероб Таиланда и французский кутюр</h3>
+        <p>Музей декоративного искусства показал парадные наряды королевы Сирикит и рассказал о её работе с Пьером Бальменом. Среди экспонатов было придворное платье 1985 года из шёлкового иката и бархата с вышивкой Lesage.</p>
+        <div class="card-actions">
+          <a class="text-link" href="https://madparis.fr/La-Mode-en-majeste-Haute-couture-et-tradition-a-la-cour-de-Thailande">Архив выставки и музейный буклет</a>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+  </main>
+  <footer class="footer">
+    <div class="wrap footer__inside">
+      <div><a class="footer__brand" href="index.html">Мир высокой моды</a><p>Учебная цифровая выставка о кутюре.</p></div>
+      <nav aria-label="Разделы сайта"><a href="index.html">Выставка</a><a href="history.html">История</a><a href="houses.html">Дома моды</a><a href="atelier.html">Ателье</a><a href="archive.html">Архив</a><a href="news.html" aria-current="page">Новости</a><a href="collection.html">Подборка</a><a href="sources.html">О проекте</a><a href="sources.html#image-credits">Авторы изображений</a></nav>
+    </div>
+  </footer>
+  <p class="visually-hidden" role="status" data-site-status></p>
+  <dialog class="exhibit-dialog" aria-labelledby="dialog-title" data-exhibit-dialog>
+    <form method="dialog" class="exhibit-dialog__close"><button type="submit" class="button button--outline" autofocus>Закрыть</button></form>
+    <div class="exhibit-dialog__grid">
+      <figure><img src="assets/monogram.png" alt="" sizes="(max-width: 640px) 90vw, 35vw"><div class="exhibit-dialog__views" hidden data-dialog-views aria-label="Ракурсы экспоната"></div></figure>
+      <div class="exhibit-dialog__copy">
+        <p class="eyebrow" data-dialog-era></p><h2 id="dialog-title" data-dialog-title></h2>
+        <p class="exhibit-dialog__material" data-dialog-material></p>
+        <div class="exhibit-dialog__notes">
+          <div><h3>Эпоха и назначение</h3><p data-dialog-context></p></div>
+          <div><h3>Крой и материалы</h3><p data-dialog-construction></p></div>
+          <div><h3>Что рассмотреть</h3><p data-dialog-detail></p></div>
+        </div>
+        <p class="muted" data-dialog-credit></p>
+        <div class="card-actions"><a class="text-link" data-dialog-source>Источник фотографии</a><a class="text-link" data-dialog-reference hidden></a><a class="text-link" data-dialog-anatomy hidden>Разобрать крой в «Анатомии одежды»</a><button type="button" class="button button--outline" data-save aria-pressed="false">Сохранить</button></div>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

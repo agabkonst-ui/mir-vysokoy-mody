@@ -1,0 +1,900 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Архив с подробными описаниями экспонатов, справочником видов одежды и музейными источниками.">
+  <title>Архив — Мир высокой моды</title>
+  <link rel="icon" href="assets/monogram.png" type="image/png">
+  <script src="js/theme-start.js"></script>
+  <link rel="stylesheet" href="css/main.css">
+  <script defer src="js/start.js"></script>
+</head>
+<body data-page="archive">
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="masthead">
+    <div class="wrap masthead__inside">
+      <a class="brand" href="index.html" aria-label="Мир высокой моды, главная"><span class="brand__monogram" aria-hidden="true">М</span><span class="brand__title">Мир высокой<br>моды</span></a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" data-menu-toggle>Меню</button>
+      <nav class="site-nav" id="site-nav" aria-label="Главная навигация"><a href="index.html">Выставка</a><a href="history.html">История</a><a href="houses.html">Дома моды</a><a href="atelier.html">Ателье</a><a href="archive.html" aria-current="page">Архив</a><a href="news.html">Новости</a></nav>
+      <div class="masthead__tools">
+        <button class="theme-toggle" type="button" aria-label="Тёмная тема" aria-pressed="false" data-theme-toggle><span class="theme-toggle__symbol" aria-hidden="true"></span><span data-theme-label>Тёмная</span></button>
+        <a class="saved-link" href="collection.html" >Подборка<span class="saved-link__count" hidden data-saved-count>0</span></a>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+<section class="page-intro wrap" aria-labelledby="page-title">
+    
+    <h1 id="page-title">Архив экспонатов</h1>
+    <p>По каждой вещи можно узнать, для чего её носили, как она скроена и какие детали видны на фотографии.</p><div class="page-actions"><a class="button" href="#archive-catalog">К экспонатам</a><a class="button button--outline" href="archive.html?q=2026#archive-catalog">Образы 2026 года</a><a class="text-link" href="#garment-guide">Виды одежды</a></div>
+  </section>
+    <section class="wrap section archive" id="archive-catalog" aria-label="Поиск и экспонаты">
+      <form class="archive__filter" data-archive-filter method="get" action="archive.html">
+        <label class="archive__search">Поиск<input type="search" name="q" placeholder="Например, шёлк или Dior"></label>
+        <label>Дом моды<select name="house"><option value="">Все дома</option><option value="worth">House of Worth</option><option value="chanel">Chanel</option><option value="dior">Dior</option><option value="balenciaga">Balenciaga</option><option value="ysl">Yves Saint Laurent</option><option value="iris">Iris van Herpen</option><option value="thom-browne">Thom Browne</option><option value="schiaparelli">Schiaparelli</option><option value="giorgio-armani">Giorgio Armani</option><option value="miss-sohee">Miss Sohee</option></select></label>
+        <label>Эпоха<select name="era"><option value="">Все века</option><option value="18">XVIII век</option><option value="19">XIX век</option><option value="20">XX век</option><option value="21">XXI век</option></select></label>
+        <label>Тип<select name="kind"><option value="">Все типы</option><option value="dress">Платья</option><option value="suit">Костюмы и жакеты</option><option value="coat">Пальто и накидки</option><option value="top">Топы и лифы</option><option value="court">Придворная одежда</option><option value="portrait">Портреты</option></select></label>
+        <label>Порядок<select name="sort"><option value="old">Сначала ранние</option><option value="new">Сначала поздние</option></select></label>
+        <div class="archive__actions"><button type="submit" class="button">Найти</button><button type="reset" class="button button--outline">Сбросить</button></div>
+      </form>
+      <p class="archive__count" role="status" data-archive-count>Экспонатов: 99</p>
+      <div class="editorial-grid exhibit-grid" data-order="old" data-archive-list><article class="exhibit-card surface-card" id="peter-court" data-archive-card data-exhibit-house="">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Парадный кафтан и камзол Петра I" data-open-exhibit data-id="peter-court"><img src="assets/img/peter-court.webp" width="900" height="545" alt="Парадный кафтан и камзол Петра I" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">1724</p><h2>Парадный кафтан и камзол Петра I</h2>
+        <p>Шёлковый репс, холст, серебряные нити</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Кафтан и камзол Петра I входят в парадный ансамбль из коллекции Эрмитажа. Вышитая орденская звезда и серебряное шитьё подчёркивают церемониальное назначение.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="peter-court">Детали</button><button type="button" class="button button--outline" data-save data-id="peter-court" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="catherine-coronation-1724" data-archive-card data-exhibit-house="">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Коронационное платье Екатерины I" data-open-exhibit data-id="catherine-coronation-1724"><img src="assets/img/women-catherine-1724.webp" width="811" height="1000" alt="Вишнёвое коронационное платье Екатерины I, экспозиция Оружейной палаты" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">1724</p><h2>Коронационное платье Екатерины I</h2>
+        <p>Вишнёвый шёлк, канитель, серебряные, льняные и шёлковые нити</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Коронационное платье Екатерины I сохранилось в Оружейной палате. Платье из французского шёлка, по данным музея, вероятно, заказали в Берлине. В его силуэте читаются традиции испанского парадного костюма.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="catherine-coronation-1724">Детали</button><button type="button" class="button button--outline" data-save data-id="catherine-coronation-1724" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="women-robe-volante" data-archive-card data-exhibit-house="">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Французское платье robe volante" data-open-exhibit data-id="women-robe-volante"><img src="assets/img/women-robe-volante.webp" width="919" height="1200" alt="Французское платье robe volante" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">около 1730</p><h2>Французское платье robe volante</h2>
+        <p>Шёлк</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Французское платье из шёлка относится к ранней форме robe volante. Запас ткани собран в складки, которые спускаются от горловины и расходятся к подолу.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="women-robe-volante">Детали</button><button type="button" class="button button--outline" data-save data-id="women-robe-volante" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="court-fr" data-archive-card data-exhibit-house="">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Парадный мужской костюм, Франция" data-open-exhibit data-id="court-fr"><img src="assets/img/court-france.webp" width="645" height="900" alt="Парадный мужской костюм, Франция" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">1750–1775</p><h2>Парадный мужской костюм, Франция</h2>
+        <p>Шёлк</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Мужской французский придворный костюм середины XVIII века. Расположение декора на полах и манжетах помогает прочитать объём и назначение вещи.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="court-fr">Детали</button><button type="button" class="button button--outline" data-save data-id="court-fr" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="qing-court" data-archive-card data-exhibit-house="">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Императорское придворное облачение династии Цин" data-open-exhibit data-id="qing-court"><img src="assets/img/qing-imperial-robe.webp" width="900" height="618" alt="Императорское придворное облачение династии Цин" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">первая половина XVIII века</p><h2>Императорское придворное облачение династии Цин</h2>
+        <p>Шёлк и металлическая нить</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Императорское придворное облачение династии Цин. Сопоставьте распределение декора и форму рукава с французским парадным костюмом.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="qing-court">Детали</button><button type="button" class="button button--outline" data-save data-id="qing-court" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="women-robe-francaise" data-archive-card data-exhibit-house="">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Придворное платье французского типа" data-open-exhibit data-id="women-robe-francaise"><img src="assets/img/women-robe-francaise.webp" width="913" height="1200" alt="Придворное платье французского типа, Великобритания, около 1750 года" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">около 1750</p><h2>Придворное платье французского типа</h2>
+        <p>Шёлк и металлическая нить</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Британское придворное платье около 1750 года выполнено по французской моде. Прилегающий лиф, открытая спереди верхняя юбка и широкий объём у бёдер образуют парадный силуэт robe à la française.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="women-robe-francaise">Детали</button><button type="button" class="button button--outline" data-save data-id="women-robe-francaise" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="russian-court" data-archive-card data-exhibit-house="">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Мужской костюм с золотным шитьём, Россия" data-open-exhibit data-id="russian-court"><img src="assets/img/russian-court.webp" width="330" height="603" alt="Мужской костюм с золотным шитьём, Россия" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">середина XVIII века</p><h2>Мужской костюм с золотным шитьём, Россия</h2>
+        <p>Сукно, холст, саржа, металлические нити</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Золото и серебро в вышивке сосредоточены у застёжки, карманов и обшлагов. При движении эти детали привлекают взгляд.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="russian-court">Детали</button><button type="button" class="button button--outline" data-save data-id="russian-court" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="mens-habit-1780" data-archive-card data-exhibit-house="">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Шёлковый придворный костюм" data-open-exhibit data-id="mens-habit-1780"><img src="assets/img/mens-habit-1780.webp" width="604" height="920" alt="Шёлковый придворный костюм с цветочной вышивкой" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">1780–1790</p><h2>Шёлковый придворный костюм</h2>
+        <p>Шёлк</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Метрополитен-музей датирует костюм 1780–1790 годами и предполагает французское происхождение. Мелкий геометрический рисунок ткани служит фоном для разноцветных вышитых цветов, размещённых вдоль бортов, на обшлагах и у карманов.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="mens-habit-1780">Детали</button><button type="button" class="button button--outline" data-save data-id="mens-habit-1780" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="alexander-coronation" data-archive-card data-exhibit-house="">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Коронационный костюм Александра I" data-open-exhibit data-id="alexander-coronation"><img src="assets/img/alexander-coronation.webp" width="500" height="850" alt="Коронационный костюм Александра I" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">1801</p><h2>Коронационный костюм Александра I</h2>
+        <p>Сукно, замша, кожа и фетр</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Александр I использовал для коронации форму офицера Преображенского полка. Комплект показывает, какое значение в парадной одежде имели ритуал и детали униформы.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="alexander-coronation">Детали</button><button type="button" class="button button--outline" data-save data-id="alexander-coronation" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="kurakin" data-archive-card data-exhibit-house="">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Портрет князя А. Б. Куракина, Владимир Боровиковский" data-open-exhibit data-id="kurakin"><img src="assets/img/kurakin-portrait.webp" width="610" height="900" alt="Портрет князя А. Б. Куракина, Владимир Боровиковский" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">1801–1802</p><h2>Портрет князя А. Б. Куракина, Владимир Боровиковский</h2>
+        <p>Холст, масло</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Владимир Боровиковский изобразил князя Александра Куракина в парадном костюме. На портрете видны орденские знаки и материалы, с помощью которых подчёркивали положение при дворе.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="kurakin">Детали</button><button type="button" class="button button--outline" data-save data-id="kurakin" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="women-empire-muslin" data-archive-card data-exhibit-house="">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Муслиновое платье эпохи ампира" data-open-exhibit data-id="women-empire-muslin"><img src="assets/img/women-empire-muslin.webp" width="759" height="1200" alt="Муслиновое платье эпохи ампира" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">1810–1812</p><h2>Муслиновое платье эпохи ампира</h2>
+        <p>Хлопковый муслин</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Высокая линия талии и длинная юбка придают вечернему платью лёгкий вертикальный силуэт. Тонкий хлопковый муслин такого качества изготовляли и вышивали в Индии для европейских и американских заказчиков.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="women-empire-muslin">Детали</button><button type="button" class="button button--outline" data-save data-id="women-empire-muslin" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="mens-ensemble-1820" data-archive-card data-exhibit-house="">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Американский костюм с фраком" data-open-exhibit data-id="mens-ensemble-1820"><img src="assets/img/mens-ensemble-1820.webp" width="651" height="920" alt="Американский ансамбль с высоким поясом брюк и фраком" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">около 1820</p><h2>Американский костюм с фраком</h2>
+        <p>Шерсть, хлопок, шёлк, лён</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Светлые длинные брюки собраны высоко на корпусе. У тёмного фрака перед заканчивается выше естественной талии, а узкий лиф подчёркивает грудь.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="mens-ensemble-1820">Детали</button><button type="button" class="button button--outline" data-save data-id="mens-ensemble-1820" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="mens-tailcoat" data-archive-card data-exhibit-house="">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Шёлковый фрак с жилетом и длинными брюками, Великобритания" data-open-exhibit data-id="mens-tailcoat"><img src="assets/img/mens-tailcoat.webp" width="693" height="900" alt="Шёлковый фрак с жилетом и длинными брюками, Великобритания" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">около 1833</p><h2>Шёлковый фрак с жилетом и длинными брюками, Великобритания</h2>
+        <p>Шёлк</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Британский шёлковый фрак показан с жилетом и длинными брюками. Контраст длинных фалд и короткой передней части определяет характерный силуэт.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="mens-tailcoat">Детали</button><button type="button" class="button button--outline" data-save data-id="mens-tailcoat" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="women-romantic-1835" data-archive-card data-exhibit-house="">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Британское вечернее платье с пышными рукавами" data-open-exhibit data-id="women-romantic-1835"><img src="assets/img/women-romantic-1835.webp" width="723" height="1200" alt="Британское вечернее платье с пышными рукавами" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">около 1835</p><h2>Британское вечернее платье с пышными рукавами</h2>
+        <p>Шёлк, шерсть и хлопок</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>В вечернем платье около 1835 года объём сосредоточен на плечах и в широкой юбке. Посаженный по фигуре лиф обозначает талию между ними.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="women-romantic-1835">Детали</button><button type="button" class="button button--outline" data-save data-id="women-romantic-1835" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="women-crinoline-1865" data-archive-card data-exhibit-house="">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Французское шёлковое платье 1860-х" data-open-exhibit data-id="women-crinoline-1865"><img src="assets/img/women-crinoline-1865.webp" width="1000" height="1194" alt="Французское шёлковое платье 1860-х" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">около 1865</p><h2>Французское шёлковое платье 1860-х</h2>
+        <p>Шёлк</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Широкая юбка французского платья около 1865 года характерна для эпохи кринолина. Ровные вертикальные линии на ткани расходятся от талии к широкому подолу.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="women-crinoline-1865">Детали</button><button type="button" class="button button--outline" data-save data-id="women-crinoline-1865" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="mens-suit-1860" data-archive-card data-exhibit-house="">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Мужской кашемировый костюм с вышивкой" data-open-exhibit data-id="mens-suit-1860"><img src="assets/img/mens-suit-1860.webp" width="580" height="920" alt="Мужской костюм из кашемировой саржи с шёлковой вышивкой" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">1860-е</p><h2>Мужской кашемировый костюм с вышивкой</h2>
+        <p>Кашемировая саржа, шёлковая вышивка</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Музейный ансамбль из светлого кашемира вышили в Индии для европейского рынка. Шёлковый орнамент подчёркивает борта пиджака и повторяется на брюках.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="mens-suit-1860">Детали</button><button type="button" class="button button--outline" data-save data-id="mens-suit-1860" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="women-worth-1872" data-archive-card data-exhibit-house="worth">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Бальное платье Чарльза Фредерика Уорта" data-open-exhibit data-id="women-worth-1872"><img src="assets/img/women-worth-1872.webp" width="924" height="1200" alt="Бальное платье Чарльза Фредерика Уорта" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">около 1872</p><h2>Бальное платье Чарльза Фредерика Уорта</h2>
+        <p>Шёлк</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Бальное платье House of Worth около 1872 года построено вокруг удлинённой спинки и шлейфа. Ярусы контрастной отделки делают различие между передней юбкой и задней драпировкой особенно заметным.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="women-worth-1872">Детали</button><button type="button" class="button button--outline" data-save data-id="women-worth-1872" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="worth-afternoon-1875" data-archive-card data-exhibit-house="worth">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Зелёное дневное платье Worth" data-open-exhibit data-id="worth-afternoon-1875"><img src="assets/img/worth-afternoon-1875.webp" width="646" height="920" alt="Дневное платье Worth из зелёного шёлка" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">около 1875</p><h2>Зелёное дневное платье Worth</h2>
+        <p>Шёлк</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Чарльз Фредерик Уорт создал это шёлковое платье для дневного гардероба. Зелёная драпировка переда подчёркивает контраст с тёмным лифом.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="worth-afternoon-1875">Детали</button><button type="button" class="button button--outline" data-save data-id="worth-afternoon-1875" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="worth-autumn-1877" data-archive-card data-exhibit-house="worth">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Платье Worth с осенними листьями" data-open-exhibit data-id="worth-autumn-1877"><img src="assets/img/worth-autumn-1877.webp" width="477" height="920" alt="Шёлковое платье Worth с мотивом осенних листьев" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">около 1877</p><h2>Платье Worth с осенними листьями</h2>
+        <p>Шёлк</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>У платья для ужина бронзовый шёлк служит фоном для мотива осенних листьев. Тон ткани меняется между гладкими и собранными участками.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="worth-autumn-1877">Детали</button><button type="button" class="button button--outline" data-save data-id="worth-autumn-1877" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="worth-tea-1880" data-archive-card data-exhibit-house="worth">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Светлое чайное платье Worth" data-open-exhibit data-id="worth-tea-1880"><img src="assets/img/worth-tea-1880.webp" width="468" height="920" alt="Светлое шёлковое чайное платье Worth" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">около 1880</p><h2>Светлое чайное платье Worth</h2>
+        <p>Шёлк</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Светлое чайное платье Чарльза Фредерика Уорта закрыто у шеи. Продольные складки переда ведут взгляд к подолу.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="worth-tea-1880">Детали</button><button type="button" class="button button--outline" data-save data-id="worth-tea-1880" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="wilde" data-archive-card data-exhibit-house="">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Оскар Уайльд, фотограф Наполеон Сарони" data-open-exhibit data-id="wilde"><img src="assets/img/mens-wilde.webp" width="528" height="900" alt="Оскар Уайльд, фотограф Наполеон Сарони" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">1882</p><h2>Оскар Уайльд, фотограф Наполеон Сарони</h2>
+        <p>Бархат и шёлк в костюме на фотографии</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>На снимке Наполеона Сарони Оскар Уайльд позирует в бархатном жакете и жилете. Это один из авторских образов конца XIX века.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="wilde">Детали</button><button type="button" class="button button--outline" data-save data-id="wilde" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="worth-ball-1887" data-archive-card data-exhibit-house="worth">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Жёлтое бальное платье Worth" data-open-exhibit data-id="worth-ball-1887"><img src="assets/img/worth-ball-1887.webp" width="429" height="920" alt="Жёлтое бальное платье Worth со шлейфом" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">около 1887</p><h2>Жёлтое бальное платье Worth</h2>
+        <p>Шёлк, стекло, металлическая нить</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Жёлтое бальное платье Worth держит объём вокруг бёдер и продолжается длинным шлейфом. Отделка подчеркивает линии лифа и юбки.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="worth-ball-1887">Детали</button><button type="button" class="button button--outline" data-save data-id="worth-ball-1887" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="worth-feathers-1890" data-archive-card data-exhibit-house="worth">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Вечернее пальто Worth с перьями" data-open-exhibit data-id="worth-feathers-1890"><img src="assets/img/worth-feathers-1890.webp" width="636" height="920" alt="Тёмное вечернее пальто Worth с перьевой отделкой" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">около 1890</p><h2>Вечернее пальто Worth с перьями</h2>
+        <p>Шёлк, перья</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Длинное тёмное пальто Worth предназначалось для вечернего гардероба. Фактурная отделка на воротнике и манжетах выполнена из перьев.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="worth-feathers-1890">Детали</button><button type="button" class="button button--outline" data-save data-id="worth-feathers-1890" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="worth-tea-1894" data-archive-card data-exhibit-house="worth">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Узорчатое чайное платье Worth" data-open-exhibit data-id="worth-tea-1894"><img src="assets/img/worth-tea-1894.webp" width="607" height="920" alt="Узорчатое чайное платье Worth со шлейфом" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">1894</p><h2>Узорчатое чайное платье Worth</h2>
+        <p>Шёлк, хлопок</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>В чайном платье Worth 1894 года верх собран мягкими складками. Длинная юбка плавно переходит в шлейф.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="worth-tea-1894">Детали</button><button type="button" class="button button--outline" data-save data-id="worth-tea-1894" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="worth-evening" data-archive-card data-exhibit-house="worth">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Вечернее платье Worth" data-open-exhibit data-id="worth-evening"><img src="assets/img/worth-hero.webp" width="930" height="1200" alt="Вечернее платье House of Worth" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">1898–1900</p><h2>Вечернее платье Worth</h2>
+        <p>Шёлк, хлопок</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Вечернее платье дома Worth. Широкая юбка с длинным шлейфом и прилегающий лиф создают контраст формы. На ткани рисунок читается и в общем виде, и крупным планом.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="worth-evening">Детали</button><button type="button" class="button button--outline" data-save data-id="worth-evening" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="mens-formal-1900" data-archive-card data-exhibit-house="">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Венский костюм с визиткой" data-open-exhibit data-id="mens-formal-1900"><img src="assets/img/mens-formal-1900.webp" width="612" height="920" alt="Венский мужской костюм для официальных случаев" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">1890–1910</p><h2>Венский костюм с визиткой</h2>
+        <p>Состав ткани в карточке музея не указан</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Венский музей относит трёхчастный костюм к одежде для официальных случаев на рубеже веков. Закруглённые полы тёмной визитки уходят назад и постепенно открывают брюки.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="mens-formal-1900">Детали</button><button type="button" class="button button--outline" data-save data-id="mens-formal-1900" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="worth-opera-coat-1900" data-archive-card data-exhibit-house="worth">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Узорчатое вечернее пальто Worth" data-open-exhibit data-id="worth-opera-coat-1900"><img src="assets/img/worth-opera-coat-1900.webp" width="633" height="920" alt="Шёлковое вечернее пальто Worth с крупным тёмным узором" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">около 1900</p><h2>Узорчатое вечернее пальто Worth</h2>
+        <p>Шёлк</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Вечернее пальто из шёлка раскрывается крупным тёмным рисунком на светлом фоне. Перед и рукава обрамляют эту поверхность тёмными вертикалями.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="worth-opera-coat-1900">Детали</button><button type="button" class="button button--outline" data-save data-id="worth-opera-coat-1900" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="mens-vienna-1910" data-archive-card data-exhibit-house="">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Мужской костюм для официальных случаев" data-open-exhibit data-id="mens-vienna-1910"><img src="assets/img/mens-vienna-1910.webp" width="600" height="900" alt="Мужской костюм для официальных случаев" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">около 1910</p><h2>Мужской костюм для официальных случаев</h2>
+        <p>Шерсть fil-à-fil, хлопковый атлас, роговые пуговицы</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Мужской костюм для официальных случаев из коллекции Wien Museum. Сопоставьте длину пиджака и линию застёжки с британским фраком XIX века.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="mens-vienna-1910">Детали</button><button type="button" class="button button--outline" data-save data-id="mens-vienna-1910" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="worth-taffeta" data-archive-card data-exhibit-house="worth">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Платье Worth из оранжевой тафты" data-open-exhibit data-id="worth-taffeta"><img src="assets/img/worth-1913.webp" width="500" height="708" alt="Вечернее платье House of Worth из оранжевой тафты" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">около 1913</p><h2>Платье Worth из оранжевой тафты</h2>
+        <p>Шёлковая тафта, парча, сетка и бисер</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Оранжевая тафта задаёт объём, а парча и сетка усложняют поверхность. Сравните это платье с более ранней моделью Worth.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="worth-taffeta">Детали</button><button type="button" class="button button--outline" data-save data-id="worth-taffeta" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="chanel-wedding" data-archive-card data-exhibit-house="chanel">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Свадебное платье Chanel" data-open-exhibit data-id="chanel-wedding"><img src="assets/img/chanel-1923.webp" width="500" height="750" alt="Свадебное платье Габриэль Шанель из бархата" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">1923</p><h2>Свадебное платье Chanel</h2>
+        <p>Бархат</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Свадебное платье Габриэль Шанель из бархата. Тон поверхности и сдержанная линия помогают заметить работу с материалом.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="chanel-wedding">Детали</button><button type="button" class="button button--outline" data-save data-id="chanel-wedding" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="mens-fashion-1920s" data-archive-card data-exhibit-house="">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Мужские костюмы в парижской витрине" data-open-exhibit data-id="mens-fashion-1920s"><img src="assets/img/mens-fashion-1920s.webp" width="693" height="920" alt="Витрина мужских костюмов на фотографии Эжена Атже" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">1923–1924</p><h2>Мужские костюмы в парижской витрине</h2>
+        <p>Состав костюмных тканей по фотографии не установлен</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>На фотографии Эжена Атже показана парижская витрина с мужскими костюмами. На манекенах различимы пиджаки, жилеты и галстуки, а перед ними выставлены образцы ткани.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="mens-fashion-1920s">Детали</button><button type="button" class="button button--outline" data-save data-id="mens-fashion-1920s" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="chanel-fringe" data-archive-card data-exhibit-house="chanel">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Синее платье Chanel с бахромой" data-open-exhibit data-id="chanel-fringe"><img src="assets/img/chanel-1926.webp" width="330" height="601" alt="Вечернее платье Габриэль Шанель с синей бахромой" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">1926</p><h2>Синее платье Chanel с бахромой</h2>
+        <p>Шёлковый креп, шёлковая бахрома</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Длинная синяя бахрома оборачивается вокруг основы платья и меняет рисунок силуэта в движении. Конструкция видна особенно хорошо у плеча.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="chanel-fringe">Детали</button><button type="button" class="button button--outline" data-save data-id="chanel-fringe" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="mens-pinstripe-1930s" data-archive-card data-exhibit-house="">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Двубортный костюм в полоску" data-open-exhibit data-id="mens-pinstripe-1930s"><img src="assets/img/mens-pinstripe-1930s.webp" width="613" height="920" alt="Венский двубортный костюм в тонкую полоску" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">1930–1949</p><h2>Двубортный костюм в полоску</h2>
+        <p>Состав ткани в карточке музея не указан</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Венский музей датирует этот двубортный костюм 1930–1949 годами и относит его к одежде для официальных случаев. Широкие заострённые лацканы и два ряда пуговиц подчёркивают грудь и плечи.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="mens-pinstripe-1930s">Детали</button><button type="button" class="button button--outline" data-save data-id="mens-pinstripe-1930s" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="balenciaga-jacket-1938" data-archive-card data-exhibit-house="balenciaga">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Жакет Balenciaga из шерсти в ёлочку" data-open-exhibit data-id="balenciaga-jacket-1938"><img src="assets/img/balenciaga-jacket-1938.webp" width="907" height="1150" alt="Жакет Balenciaga из шерсти в ёлочку" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">1938</p><h2>Жакет Balenciaga из шерсти в ёлочку</h2>
+        <p>Чёрная шерсть с рисунком в ёлочку</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Приталенный жакет относится к первым годам парижского дома Баленсиаги.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="balenciaga-jacket-1938">Детали</button><button type="button" class="button button--outline" data-save data-id="balenciaga-jacket-1938" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="balenciaga-bolero-1940" data-archive-card data-exhibit-house="balenciaga">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Расшитое болеро Balenciaga" data-open-exhibit data-id="balenciaga-bolero-1940"><img src="assets/img/balenciaga-bolero-1940.webp" width="920" height="873" alt="Расшитое болеро Balenciaga" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">1940</p><h2>Расшитое болеро Balenciaga</h2>
+        <p>Чёрный шерстяной креп, бисер и декоративный шнур</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Болеро 1940 года относится к ранней парижской высокой моде Баленсиаги.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="balenciaga-bolero-1940">Детали</button><button type="button" class="button button--outline" data-save data-id="balenciaga-bolero-1940" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="women-gres-1942" data-archive-card data-exhibit-house="">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Вечернее платье Мадам Гре" data-open-exhibit data-id="women-gres-1942"><img src="assets/img/women-gres-1942.webp" width="374" height="500" alt="Вечернее платье Мадам Гре" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">около 1942</p><h2>Вечернее платье Мадам Гре</h2>
+        <p>Джерси из шёлка и вискозы, органза</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>У длинного вечернего платья Grès плиссированный верх собран вокруг талии, а на передней части ткани складываются в треугольник. Лиф держится на основе из чёрной органзы.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="women-gres-1942">Детали</button><button type="button" class="button button--outline" data-save data-id="women-gres-1942" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="mens-grant-1940s" data-archive-card data-exhibit-house="">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Кэри Грант в тёмном пиджаке" data-open-exhibit data-id="mens-grant-1940s"><img src="assets/img/mens-grant-1940s.webp" width="784" height="980" alt="Кэри Грант в тёмном пиджаке, студийный портрет" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">1940-е годы</p><h2>Кэри Грант в тёмном пиджаке</h2>
+        <p>Состав ткани по чёрно-белому фото не установлен</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Студийный портрет показывает, как Голливуд представлял элегантный мужской образ 1940-х. Линию тёмного пиджака подчёркивают светлая сорочка, галстук и выступающая манжета.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="mens-grant-1940s">Детали</button><button type="button" class="button button--outline" data-save data-id="mens-grant-1940s" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="dior-bar" data-archive-card data-exhibit-house="dior">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Костюм Bar, Dior" data-open-exhibit data-id="dior-bar"><img src="assets/img/dior-bar.webp" width="500" height="889" alt="Костюм Bar, Christian Dior" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">1947</p><h2>Костюм Bar, Dior</h2>
+        <p>Шёлк и шерсть</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Ансамбль Bar из первой коллекции Dior. Жакет с выраженной талией и округлением на бёдрах сочетается с объёмной тёмной юбкой.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="dior-bar">Детали</button><button type="button" class="button button--outline" data-save data-id="dior-bar" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="balenciaga-1951" data-archive-card data-exhibit-house="balenciaga">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Вечернее платье Баленсиаги" data-open-exhibit data-id="balenciaga-1951"><img src="assets/img/balenciaga-1951.webp" width="500" height="792" alt="Вечернее платье Кристобаля Баленсиаги" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">весна 1951</p><h2>Вечернее платье Баленсиаги</h2>
+        <p>Шёлковая тафта, шёлковая органза и хлопковое пике</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Вечернее платье Баленсиаги помогает рассмотреть, как объём организован вокруг корпуса. Важны общий контур, движение материала и линия выреза.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="balenciaga-1951">Детали</button><button type="button" class="button button--outline" data-save data-id="balenciaga-1951" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="dior-nuit-1954" data-archive-card data-exhibit-house="dior">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Вечернее платье Nuit d’Espagne" data-open-exhibit data-id="dior-nuit-1954"><img src="assets/img/dior-nuit-1954.webp" width="626" height="920" alt="Платье Nuit d’Espagne из белого вышитого хлопка" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">1954</p><h2>Вечернее платье Nuit d’Espagne</h2>
+        <p>Вышитый хлопок</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Кристиан Диор создал это открытое вечернее платье из белого хлопка. Волнистые полосы вышивки меняют шаг от края лифа до низа юбки.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="dior-nuit-1954">Детали</button><button type="button" class="button button--outline" data-save data-id="dior-nuit-1954" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="balenciaga-balloon-1954" data-archive-card data-exhibit-house="balenciaga">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Коктейльное платье Balenciaga с юбкой-баллоном" data-open-exhibit data-id="balenciaga-balloon-1954"><img src="assets/img/balenciaga-balloon-1954.webp" width="796" height="1150" alt="Коктейльное платье Balenciaga с юбкой-баллоном" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">осень–зима 1954/55</p><h2>Коктейльное платье Balenciaga с юбкой-баллоном</h2>
+        <p>Чёрная тафта</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Баленсиага использовал юбку-баллон для создания округлого контура в середине 1950-х.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="balenciaga-balloon-1954">Детали</button><button type="button" class="button button--outline" data-save data-id="balenciaga-balloon-1954" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="chanel-suit-1955" data-archive-card data-exhibit-house="chanel">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Тёмный костюм Chanel с отложным воротником" data-open-exhibit data-id="chanel-suit-1955"><img src="assets/img/chanel-suit-1955.webp" width="737" height="1150" alt="Тёмный костюм Chanel с отложным воротником" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">Около 1955 года</p><h2>Тёмный костюм Chanel с отложным воротником</h2>
+        <p>Шерсть и шёлк</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Жакет и юбка из собрания Музея моды в Монреале относятся к первым годам после возобновления работы дома в 1954 году.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="chanel-suit-1955">Детали</button><button type="button" class="button button--outline" data-save data-id="chanel-suit-1955" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="mens-cole" data-archive-card data-exhibit-house="">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Вечерний фрак Нэта Кинга Коула от Sy Devore" data-open-exhibit data-id="mens-cole"><img src="assets/img/mens-cole.webp" width="486" height="900" alt="Вечерний фрак Нэта Кинга Коула от Sy Devore" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">30 сентября 1957</p><h2>Вечерний фрак Нэта Кинга Коула от Sy Devore</h2>
+        <p>Тёмно-синяя шерсть, шёлк, пластмассовые пуговицы</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Сай Девор создал фрак для Нэта Кинга Коула, сыгравшего композитора У. К. Хэнди в фильме «Сент-Луисский блюз». Музей датирует вещь 1957 годом. Фильм вышел в 1958 году.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="mens-cole">Детали</button><button type="button" class="button button--outline" data-save data-id="mens-cole" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="balenciaga-chemise" data-archive-card data-exhibit-house="balenciaga">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Свободный силуэт Balenciaga" data-open-exhibit data-id="balenciaga-chemise"><img src="assets/img/balenciaga-1957.webp" width="500" height="771" alt="Чёрное платье свободного кроя Кристобаля Баленсиаги" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">1957</p><h2>Свободный силуэт Balenciaga</h2>
+        <p>Чёрная шерсть букле</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>В свободном платье Balenciaga ткань отходит от тела, а контур формируется от плеча. Это выразительный контраст с подчёркнутой талией Dior.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="balenciaga-chemise">Детали</button><button type="button" class="button button--outline" data-save data-id="balenciaga-chemise" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="dior-trapeze" data-archive-card data-exhibit-house="dior">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Платье линии Trapèze, Dior" data-open-exhibit data-id="dior-trapeze"><img src="assets/img/dior-trapeze.webp" width="500" height="667" alt="Платье линии Trapèze, Ив Сен-Лоран для Dior" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">1958</p><h2>Платье линии Trapèze, Dior</h2>
+        <p>Шерстяная фланель</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Ив Сен-Лоран создал этот силуэт для Dior. Форма раскрывается книзу, а вес ткани поддерживает чистую линию.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="dior-trapeze">Детали</button><button type="button" class="button button--outline" data-save data-id="dior-trapeze" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="balenciaga-babydoll-1958" data-archive-card data-exhibit-house="balenciaga">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Коктейльное платье baby-doll, Balenciaga" data-open-exhibit data-id="balenciaga-babydoll-1958"><img src="assets/img/balenciaga-1958.webp" width="250" height="603" alt="Коктейльное платье baby-doll Кристобаля Баленсиаги" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">зима 1958</p><h2>Коктейльное платье baby-doll, Balenciaga</h2>
+        <p>Кружево, жёсткая сетка и нейлоновая тесьма</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Модель baby-doll из собрания Художественного музея Филадельфии относится к опытам Баленсиаги со свободным силуэтом.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="balenciaga-babydoll-1958">Детали</button><button type="button" class="button button--outline" data-save data-id="balenciaga-babydoll-1958" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="balenciaga-stole-1960" data-archive-card data-exhibit-house="balenciaga">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Коктейльное платье Balenciaga с драпированной панелью" data-open-exhibit data-id="balenciaga-stole-1960"><img src="assets/img/balenciaga-stole-1960.webp" width="624" height="1150" alt="Коктейльное платье Balenciaga с драпированной панелью" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">весна–лето 1960</p><h2>Коктейльное платье Balenciaga с драпированной панелью</h2>
+        <p>Чёрный шерстяной креп</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>В коктейльной коллекции весны–лета 1960 года Баленсиага соединяет прилегающий силуэт с драпировкой, напоминающей палантин.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="balenciaga-stole-1960">Детали</button><button type="button" class="button button--outline" data-save data-id="balenciaga-stole-1960" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="balenciaga-gazar-1961" data-archive-card data-exhibit-house="balenciaga">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Вечерний ансамбль Balenciaga из розового газара" data-open-exhibit data-id="balenciaga-gazar-1961"><img src="assets/img/balenciaga-gazar-1961.webp" width="603" height="1150" alt="Вечерний ансамбль Balenciaga из розового газара" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">весна–лето 1961</p><h2>Вечерний ансамбль Balenciaga из розового газара</h2>
+        <p>Розовый шёлковый газар</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Вечерний ансамбль 1961 года состоит из длинного платья и накидки.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="balenciaga-gazar-1961">Детали</button><button type="button" class="button button--outline" data-save data-id="balenciaga-gazar-1961" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="women-mondrian-1965" data-archive-card data-exhibit-house="ysl">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Платье Mondrian, Yves Saint Laurent" data-open-exhibit data-id="women-mondrian-1965"><img src="assets/img/women-mondrian-1965.webp" width="857" height="1200" alt="Платье Mondrian, Yves Saint Laurent" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">1965</p><h2>Платье Mondrian, Yves Saint Laurent</h2>
+        <p>Шерстяное джерси</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Платье относится к коллекции Сен-Лорана осень–зима 1965/66. Цветные участки и чёрные разделительные линии образуют композицию в духе живописи Пита Мондриана.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="women-mondrian-1965">Детали</button><button type="button" class="button button--outline" data-save data-id="women-mondrian-1965" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="chanel-suit-1965" data-archive-card data-exhibit-house="chanel">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Светлый костюм Chanel с тёмной отделкой" data-open-exhibit data-id="chanel-suit-1965"><img src="assets/img/chanel-suit-1965.webp" width="758" height="1150" alt="Светлый костюм Chanel с тёмной отделкой" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">1965</p><h2>Светлый костюм Chanel с тёмной отделкой</h2>
+        <p>Фактурная светлая ткань и контрастная тесьма</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Костюм haute couture из коллекции Аднана Эге Кутая состоит из светлых жакета и юбки.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="chanel-suit-1965">Детали</button><button type="button" class="button button--outline" data-save data-id="chanel-suit-1965" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="balenciaga-ivory-coat-1968" data-archive-card data-exhibit-house="balenciaga">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Шерстяное пальто Balenciaga цвета слоновой кости" data-open-exhibit data-id="balenciaga-ivory-coat-1968"><img src="assets/img/balenciaga-ivory-coat-1968.webp" width="678" height="1150" alt="Шерстяное пальто Balenciaga цвета слоновой кости" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">весна–лето 1968</p><h2>Шерстяное пальто Balenciaga цвета слоновой кости</h2>
+        <p>Шерсть цвета слоновой кости</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Светлое пальто относится к последнему году работы парижского салона Кристобаля Баленсиаги.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="balenciaga-ivory-coat-1968">Детали</button><button type="button" class="button button--outline" data-save data-id="balenciaga-ivory-coat-1968" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="balenciaga-guipure-1968" data-archive-card data-exhibit-house="balenciaga">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Коктейльное платье Balenciaga из чёрного гипюра" data-open-exhibit data-id="balenciaga-guipure-1968"><img src="assets/img/balenciaga-guipure-1968.webp" width="735" height="1150" alt="Коктейльное платье Balenciaga из чёрного гипюра" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">весна–лето 1968</p><h2>Коктейльное платье Balenciaga из чёрного гипюра</h2>
+        <p>Чёрное гипюровое кружево</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Короткое кружевное платье относится к коллекции весна–лето 1968 года.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="balenciaga-guipure-1968">Детали</button><button type="button" class="button button--outline" data-save data-id="balenciaga-guipure-1968" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="ysl-safari" data-archive-card data-exhibit-house="ysl">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Хлопковый жакет Safari, Saint Laurent Rive Gauche" data-open-exhibit data-id="ysl-safari"><img src="assets/img/ysl-safari.webp" width="683" height="1024" alt="Хлопковый жакет Safari, Saint Laurent Rive Gauche" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">1968</p><h2>Хлопковый жакет Safari, Saint Laurent Rive Gauche</h2>
+        <p>Хлопок цвета хаки</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Жакет Safari 1968 года выпустила линия готовой одежды Saint Laurent Rive Gauche.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="ysl-safari">Детали</button><button type="button" class="button button--outline" data-save data-id="ysl-safari" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="mens-nutter-1969" data-archive-card data-exhibit-house="">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Костюм-тройка Томми Наттера" data-open-exhibit data-id="mens-nutter-1969"><img src="assets/img/history-nutter-1969.webp" width="735" height="980" alt="Мужские костюмы Томми Наттера (слева) и Виктора Герберта (справа) в экспозиции V&amp;A" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">1969 год</p><h2>Костюм-тройка Томми Наттера</h2>
+        <p>Шерстяной твид с зелёными, коричневыми и красными полосами</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Томми Наттер спроектировал заказной костюм из полосатого шерстяного твида. На музейном снимке его костюм слева. Под пиджаком видно жилет, а крупный отворот ведёт взгляд от плеча к застёжке.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="mens-nutter-1969">Детали</button><button type="button" class="button button--outline" data-save data-id="mens-nutter-1969" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="ysl-bacall-1969" data-archive-card data-exhibit-house="ysl">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Вечерний ансамбль Yves Saint Laurent из гардероба Лорен Бэколл" data-open-exhibit data-id="ysl-bacall-1969"><img src="assets/img/ysl-bacall-1969.webp" width="656" height="983" alt="Вечерний ансамбль Yves Saint Laurent из гардероба Лорен Бэколл" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">осень 1969</p><h2>Вечерний ансамбль Yves Saint Laurent из гардероба Лорен Бэколл</h2>
+        <p>Шёлковая органза, пайетки и бисер</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Этот ансамбль принадлежал актрисе Лорен Бэколл.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="ysl-bacall-1969">Детали</button><button type="button" class="button button--outline" data-save data-id="ysl-bacall-1969" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="ysl-birkin-1971" data-archive-card data-exhibit-house="ysl">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Бальное платье Джейн Биркин, Yves Saint Laurent" data-open-exhibit data-id="ysl-birkin-1971"><img src="assets/img/ysl-birkin-1971.webp" width="767" height="1150" alt="Бальное платье Джейн Биркин, Yves Saint Laurent" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">1971</p><h2>Бальное платье Джейн Биркин, Yves Saint Laurent</h2>
+        <p>Креп-жоржет, белый гипюр и атлас</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Сен-Лоран создал платье для Джейн Биркин к балу Пруста 1971 года.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="ysl-birkin-1971">Детали</button><button type="button" class="button button--outline" data-save data-id="ysl-birkin-1971" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="chanel-berthelet-1972" data-archive-card data-exhibit-house="chanel">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Костюм Гастона Бертле для Chanel" data-open-exhibit data-id="chanel-berthelet-1972"><img src="assets/img/chanel-berthelet-1972.webp" width="862" height="1150" alt="Костюм Гастона Бертле для Chanel" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">Осень–зима 1972/73</p><h2>Костюм Гастона Бертле для Chanel</h2>
+        <p>Шерстяной твил и шёлковая ткань газ</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Гастон Бертле разработал этот ансамбль из жакета, юбки и косынки для Chanel.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="chanel-berthelet-1972">Детали</button><button type="button" class="button button--outline" data-save data-id="chanel-berthelet-1972" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="mens-herbert-1974" data-archive-card data-exhibit-house="">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Костюм Виктора Герберта" data-open-exhibit data-id="mens-herbert-1974"><img src="assets/img/mens-herbert-1974.webp" width="366" height="980" alt="Жёлтый шерстяной костюм Виктора Герберта в экспозиции V&amp;A" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">1974 год</p><h2>Костюм Виктора Герберта</h2>
+        <p>Жёлтая шерсть</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Музей V&amp;A хранит заказной костюм Виктора Герберта. Пара состоит из пиджака и брюк из жёлтой шерсти. Выразительные лацканы и расширенный низ брюк меняют привычные пропорции.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="mens-herbert-1974">Детали</button><button type="button" class="button button--outline" data-save data-id="mens-herbert-1974" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="women-ysl-1976" data-archive-card data-exhibit-house="ysl">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Вечернее платье Yves Saint Laurent 1976 года" data-open-exhibit data-id="women-ysl-1976"><img src="assets/img/women-ysl-1976.webp" width="680" height="1024" alt="Вечернее платье Yves Saint Laurent 1976 года" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">1976</p><h2>Вечернее платье Yves Saint Laurent 1976 года</h2>
+        <p>Атлас, бархат и тафта</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Вечернее платье из собрания Музея при FIT соединяет чёрный силуэт с рукавами цвета фуксии и бирюзовым поясом. Музей датирует французский наряд 1976 годом.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="women-ysl-1976">Детали</button><button type="button" class="button button--outline" data-save data-id="women-ysl-1976" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="ysl-gold-suit-1980" data-archive-card data-exhibit-house="ysl">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Брючный костюм Rive Gauche с золотым гипюром" data-open-exhibit data-id="ysl-gold-suit-1980"><img src="assets/img/ysl-gold-suit-1980.webp" width="606" height="900" alt="Брючный костюм Rive Gauche с золотым гипюром" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">около 1980</p><h2>Брючный костюм Rive Gauche с золотым гипюром</h2>
+        <p>Чёрный сатин, металлический гипюр и металлическая отделка</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Чёрный ансамбль около 1980 года относится к линии готовой одежды Saint Laurent Rive Gauche.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="ysl-gold-suit-1980">Детали</button><button type="button" class="button button--outline" data-save data-id="ysl-gold-suit-1980" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="ysl-matisse-1981" data-archive-card data-exhibit-house="ysl">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Ансамбль Yves Saint Laurent по мотивам Матисса" data-open-exhibit data-id="ysl-matisse-1981"><img src="assets/img/ysl-matisse-1981.webp" width="646" height="1150" alt="Ансамбль Yves Saint Laurent по мотивам Матисса" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">осень–зима 1981/82</p><h2>Ансамбль Yves Saint Laurent по мотивам Матисса</h2>
+        <p>Шерстяной этамин, бархат, пайетки, бисер и синель</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Сен-Лоран обратился к картине Анри Матисса «Румынская блуза» для коллекции 1981 года.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="ysl-matisse-1981">Детали</button><button type="button" class="button button--outline" data-save data-id="ysl-matisse-1981" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="ysl-smoking" data-archive-card data-exhibit-house="ysl">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Вечерний смокинг Saint Laurent" data-open-exhibit data-id="ysl-smoking"><img src="assets/img/ysl-smoking.webp" width="500" height="750" alt="Женский вечерний смокинг Saint Laurent Rive Gauche" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">около 1982</p><h2>Вечерний смокинг Saint Laurent</h2>
+        <p>Чёрная шерсть, атлас и шёлковый креп</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Вечерний смокинг Saint Laurent Rive Gauche около 1982 года. На этом более позднем ансамбле видна идея Le Smoking — вечерний жакет и брюки с ясной линией плеча и лацкана.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="ysl-smoking">Детали</button><button type="button" class="button button--outline" data-save data-id="ysl-smoking" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="chanel-lagerfeld-1983" data-archive-card data-exhibit-house="chanel">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Костюм Chanel в гусиную лапку" data-open-exhibit data-id="chanel-lagerfeld-1983"><img src="assets/img/chanel-lagerfeld-1983.webp" width="767" height="1150" alt="Костюм Chanel в гусиную лапку" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">Осень–зима 1983</p><h2>Костюм Chanel в гусиную лапку</h2>
+        <p>Шерсть в гусиную лапку и набивной шёлк понже</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Карл Лагерфельд создал этот комплект для Chanel в первый год работы в доме.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="chanel-lagerfeld-1983">Детали</button><button type="button" class="button button--outline" data-save data-id="chanel-lagerfeld-1983" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="dior-bohan-1983" data-archive-card data-exhibit-house="dior">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Платье и накидка Марка Боана" data-open-exhibit data-id="dior-bohan-1983"><img src="assets/img/dior-bohan-1983.webp" width="449" height="920" alt="Жёлтое платье и асимметричная накидка Марка Боана для Dior" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">лето 1983</p><h2>Платье и накидка Марка Боана</h2>
+        <p>Жёлтый шёлковый газар</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Марку Боану принадлежит вечерний комплект Dior из солнечно-жёлтого газара. Округлая накидка обрамляет платье с мягкими складками.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="dior-bohan-1983">Детали</button><button type="button" class="button button--outline" data-save data-id="dior-bohan-1983" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="mens-travolta-1985" data-archive-card data-exhibit-house="">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Вечерний смокинг Джона Траволты" data-open-exhibit data-id="mens-travolta-1985"><img src="assets/img/mens-travolta-1985.webp" width="430" height="746" alt="Джон Траволта в чёрном смокинге на ужине в Белом доме" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">9 ноября 1985</p><h2>Вечерний смокинг Джона Траволты</h2>
+        <p>Состав ткани по архивному кадру не установлен</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Джон Траволта танцует с принцессой Дианой на ужине в Белом доме. На архивном кадре видны чёрный смокинг, белая сорочка, узорный галстук-бабочка и запонки.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="mens-travolta-1985">Детали</button><button type="button" class="button button--outline" data-save data-id="mens-travolta-1985" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="ysl-van-gogh-1988" data-archive-card data-exhibit-house="ysl">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Жакет «Подсолнухи», Yves Saint Laurent" data-open-exhibit data-id="ysl-van-gogh-1988"><img src="assets/img/ysl-van-gogh-1988.webp" width="908" height="1150" alt="Жакет «Подсолнухи», Yves Saint Laurent" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">весна–лето 1988</p><h2>Жакет «Подсолнухи», Yves Saint Laurent</h2>
+        <p>Пайетки, стеклярус, бисер и ленты</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Сен-Лоран посвятил часть коллекции весна–лето 1988 года Винсенту ван Гогу.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="ysl-van-gogh-1988">Детали</button><button type="button" class="button button--outline" data-save data-id="ysl-van-gogh-1988" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="ysl-hood-1991" data-archive-card data-exhibit-house="ysl">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Вечернее платье Rive Gauche с капюшоном" data-open-exhibit data-id="ysl-hood-1991"><img src="assets/img/ysl-hood-1991.webp" width="317" height="874" alt="Вечернее платье Rive Gauche с капюшоном" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">осень–зима 1991/92</p><h2>Вечернее платье Rive Gauche с капюшоном</h2>
+        <p>Золотистое ламе Maison Abraham</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Вечернее платье из выставки об образах Азии принадлежит линии готовой одежды Saint Laurent Rive Gauche.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="ysl-hood-1991">Детали</button><button type="button" class="button button--outline" data-save data-id="ysl-hood-1991" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="dior-ferre-1992" data-archive-card data-exhibit-house="dior">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Цветочное платье Джанфранко Ферре" data-open-exhibit data-id="dior-ferre-1992"><img src="assets/img/dior-ferre-1992.webp" width="960" height="929" alt="Вечернее платье Ферре для Dior из цветочной органзы" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">весна–лето 1992</p><h2>Цветочное платье Джанфранко Ферре</h2>
+        <p>Шёлковая органза, сатин</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Джанфранко Ферре создал это платье для весенне-летней коллекции Dior Couture. Свет проходит через цветочную органзу, а плотные слои задают форму юбке.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="dior-ferre-1992">Детали</button><button type="button" class="button button--outline" data-save data-id="dior-ferre-1992" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="mens-boateng-1996" data-archive-card data-exhibit-house="">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Костюм Освальда Боатенга" data-open-exhibit data-id="mens-boateng-1996"><img src="assets/img/mens-boateng-1996.webp" width="735" height="980" alt="Тёмно-фиолетовый мужской костюм Освальда Боатенга в V&amp;A" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">1996 год</p><h2>Костюм Освальда Боатенга</h2>
+        <p>Состав ткани конкретного костюма по фото не установлен</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Тёмно-фиолетовый костюм Освальда Боатенга дополняют сорочка и галстук винного оттенка. Стройный силуэт и насыщенный цвет стали заметными признаками его работы в лондонском мужском пошиве.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="mens-boateng-1996">Детали</button><button type="button" class="button button--outline" data-save data-id="mens-boateng-1996" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="women-givenchy-1997" data-archive-card data-exhibit-house="">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Платье-пальто Givenchy Haute Couture" data-open-exhibit data-id="women-givenchy-1997"><img src="assets/img/women-givenchy-1997.webp" width="634" height="940" alt="Платье-пальто Givenchy Haute Couture" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">осень–зима 1997/98</p><h2>Платье-пальто Givenchy Haute Couture</h2>
+        <p>Шерстяной тартан, шёлковый атлас и кружево</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Александр Маккуин создал платье-пальто для Givenchy Haute Couture. Шотландская клетка, чёткое плечо и кружево соединяют приёмы портновского кроя с исторической отделкой.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="women-givenchy-1997">Детали</button><button type="button" class="button button--outline" data-save data-id="women-givenchy-1997" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="women-dior-2000" data-archive-card data-exhibit-house="dior">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Платье Dior с газетным принтом" data-open-exhibit data-id="women-dior-2000"><img src="assets/img/women-dior-2000.webp" width="592" height="1200" alt="Платье Dior с газетным принтом" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">осень–зима 2000/01</p><h2>Платье Dior с газетным принтом</h2>
+        <p>Шёлковый трикотаж с печатным рисунком</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Джон Гальяно использовал рисунок газетных полос в готовой линии Dior. На шёлковом трикотаже колонки и заголовки пересекаются по косой и меняют направление в складках.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="women-dior-2000">Детали</button><button type="button" class="button button--outline" data-save data-id="women-dior-2000" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="mens-penn-cannes-2000" data-archive-card data-exhibit-house="">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Шон Пенн в Каннах" data-open-exhibit data-id="mens-penn-cannes-2000"><img src="assets/img/mens-penn-cannes-2000.webp" width="753" height="980" alt="Шон Пенн в тёмном пиджаке на Каннском кинофестивале" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">2000 год</p><h2>Шон Пенн в Каннах</h2>
+        <p>По опубликованной фотографии материал и ателье не определены</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>На фотографии Риты Молнар с Каннского кинофестиваля Шон Пенн в тёмном пиджаке и белой сорочке. Поворот корпуса позволяет проследить линию плеча и воротника.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="mens-penn-cannes-2000">Детали</button><button type="button" class="button button--outline" data-save data-id="mens-penn-cannes-2000" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="dior-galliano-2003" data-archive-card data-exhibit-house="dior">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Красное платье Джона Гальяно" data-open-exhibit data-id="dior-galliano-2003"><img src="assets/img/dior-galliano-2003.webp" width="363" height="500" alt="Красное платье Джона Гальяно для Dior в витрине выставки в Париже" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">весна–лето 2003</p><h2>Красное платье Джона Гальяно</h2>
+        <p>Шёлковая парча, золотистое ламе, синтетический кринолин</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Красное платье Гальяно для Dior построено на диагоналях и резких перепадах объёма. Золотистое ламе обводит края полотнищ и подчёркивает направление складок.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="dior-galliano-2003">Детали</button><button type="button" class="button button--outline" data-save data-id="dior-galliano-2003" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="mens-tom-ford" data-archive-card data-exhibit-house="">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Том Форд в смокинге на Венецианском кинофестивале" data-open-exhibit data-id="mens-tom-ford"><img src="assets/img/mens-tom-ford.webp" width="500" height="754" alt="Том Форд в смокинге на Венецианском кинофестивале" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">2009</p><h2>Том Форд в смокинге на Венецианском кинофестивале</h2>
+        <p>Мужской вечерний костюм</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Том Форд в смокинге на Венецианском кинофестивале. Лацкан, белая рубашка и галстук-бабочка сохраняют узнаваемую структуру вечернего образа.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="mens-tom-ford">Детали</button><button type="button" class="button button--outline" data-save data-id="mens-tom-ford" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="chanel-evening-2009" data-archive-card data-exhibit-house="chanel">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Плиссированное вечернее платье Chanel" data-open-exhibit data-id="chanel-evening-2009"><img src="assets/img/chanel-evening-2009.webp" width="675" height="900" alt="Плиссированное вечернее платье Chanel" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">2009</p><h2>Плиссированное вечернее платье Chanel</h2>
+        <p>Чёрный плиссированный шёлк и бисер</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Вечернее платье Карла Лагерфельда для Chanel хранится в музее Школы дизайна Род-Айленда.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="chanel-evening-2009">Детали</button><button type="button" class="button button--outline" data-save data-id="chanel-evening-2009" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="women-mcqueen-2010" data-archive-card data-exhibit-house="">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Платье Plato’s Atlantis, Alexander McQueen" data-open-exhibit data-id="women-mcqueen-2010"><img src="assets/img/women-mcqueen-2010.webp" width="715" height="1200" alt="Платье Plato’s Atlantis, Alexander McQueen" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">весна–лето 2010</p><h2>Платье Plato’s Atlantis, Alexander McQueen</h2>
+        <p>Шёлк с рисунком под кожу змеи</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>В дизайнерской готовой коллекции Plato’s Atlantis Александр Маккуин использовал изображения животных и рептилий. На коротком платье узор подчёркивает округлые плечи и расширение юбки.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="women-mcqueen-2010">Детали</button><button type="button" class="button button--outline" data-save data-id="women-mcqueen-2010" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="iris-water-2010" data-archive-card data-exhibit-house="iris">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Water Dress, Iris van Herpen" data-open-exhibit data-id="iris-water-2010"><img src="assets/img/iris-water-2010.webp" width="920" height="613" alt="Water Dress, Iris van Herpen" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">2010</p><h2>Water Dress, Iris van Herpen</h2>
+        <p>Термоформованный прозрачный PETG</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Специальный проект Water Dress 2010 года возник в сотрудничестве Ирис ван Херпен с архитекторами.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="iris-water-2010">Детали</button><button type="button" class="button button--outline" data-save data-id="iris-water-2010" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="iris-printed" data-archive-card data-exhibit-house="iris">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: 3D-печатный топ Ирис ван Херпен" data-open-exhibit data-id="iris-printed"><img src="assets/img/iris-2011.webp" width="252" height="378" alt="Предмет одежды Ирис ван Херпен, напечатанный на 3D-принтере" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">2011</p><h2>3D-печатный топ Ирис ван Херпен</h2>
+        <p>Полиамид, 3D-печать</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Скульптурный топ Ирис ван Херпен создан в сотрудничестве с архитектором Исаи Блохом. Напечатанная форма образует объём вокруг корпуса.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="iris-printed">Детали</button><button type="button" class="button button--outline" data-save data-id="iris-printed" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="dior-galliano" data-archive-card data-exhibit-house="dior">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Платье-пальто Гальяно для Dior" data-open-exhibit data-id="dior-galliano"><img src="assets/img/dior-2011.webp" width="500" height="889" alt="Платье-пальто Джона Гальяно для Dior из вышитого тюля" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">весна–лето 2011</p><h2>Платье-пальто Гальяно для Dior</h2>
+        <p>Шёлк и вышитый тюль</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Платье-пальто Джона Гальяно для Dior из коллекции весна–лето 2011 года. Вышитый тюль создаёт переход между плотными и прозрачными участками.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="dior-galliano">Детали</button><button type="button" class="button button--outline" data-save data-id="dior-galliano" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="dior-simons-2012" data-archive-card data-exhibit-house="dior">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Вечерний ансамбль Рафа Симонса" data-open-exhibit data-id="dior-simons-2012"><img src="assets/img/dior-simons-2012.webp" width="517" height="920" alt="Вышитое платье-бюстье Рафа Симонса с узкими чёрными брюками" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">2012</p><h2>Вечерний ансамбль Рафа Симонса</h2>
+        <p>Вышитый шёлк, шёлковый тюль, шёлк для брюк</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Раф Симонс укоротил силуэт архивного бального платья Dior и дополнил его чёрными брюками-сигаретами. Музей моды в Бате включил комплект в серию Dress of the Year.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="dior-simons-2012">Детали</button><button type="button" class="button button--outline" data-save data-id="dior-simons-2012" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="iris-micro-2012" data-archive-card data-exhibit-house="iris">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Короткое платье из коллекции Micro, Iris van Herpen" data-open-exhibit data-id="iris-micro-2012"><img src="assets/img/iris-micro-2012.webp" width="590" height="1150" alt="Короткое платье из коллекции Micro, Iris van Herpen" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">весна–лето 2012</p><h2>Короткое платье из коллекции Micro, Iris van Herpen</h2>
+        <p>Блестящие формованные элементы. Волокнистый состав у снимка не указан</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Коллекция Micro весна–лето 2012 года возникла под впечатлением от микрофотографий Стива Гшмайсснера.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="iris-micro-2012">Детали</button><button type="button" class="button button--outline" data-save data-id="iris-micro-2012" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="mens-galliano" data-archive-card data-exhibit-house="">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Мужская коллекция Galliano, показ в Париже" data-open-exhibit data-id="mens-galliano"><img src="assets/img/mens-galliano.webp" width="500" height="753" alt="Мужская коллекция Galliano, показ в Париже" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">весна–лето 2013</p><h2>Мужская коллекция Galliano, показ в Париже</h2>
+        <p>Ткань по подиумному снимку не определена</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Образ мужской линии John Galliano весна–лето 2013 года, созданной Биллом Гейттеном. Рисунок облаков переходит с жакета на широкие шорты.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="mens-galliano">Детали</button><button type="button" class="button button--outline" data-save data-id="mens-galliano" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="chanel-atelier-2016" data-archive-card data-exhibit-house="chanel">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Вечернее платье Chanel с мерцающей отделкой" data-open-exhibit data-id="chanel-atelier-2016"><img src="assets/img/chanel-atelier-2016.webp" width="559" height="1150" alt="Вечернее платье Chanel с мерцающей отделкой" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">Весна–лето 2016</p><h2>Вечернее платье Chanel с мерцающей отделкой</h2>
+        <p>Чёрная ткань, прозрачная вставка и мерцающий декор</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Платье Карла Лагерфельда относится к весенне-летней коллекции haute couture Chanel 2016 года.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="chanel-atelier-2016">Детали</button><button type="button" class="button button--outline" data-save data-id="chanel-atelier-2016" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="iris-lucid-2016" data-archive-card data-exhibit-house="iris">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Платье Lucid, образ № 4" data-open-exhibit data-id="iris-lucid-2016"><img src="assets/img/iris-lucid-2016.webp" width="862" height="1150" alt="Платье Lucid, образ № 4" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">осень–зима 2016/17</p><h2>Платье Lucid, образ № 4</h2>
+        <p>Прозрачный акрил, полимерные соединения и текстильная основа</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Образ № 4 относится к коллекции Lucid, представленной в Париже в 2016 году.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="iris-lucid-2016">Детали</button><button type="button" class="button button--outline" data-save data-id="iris-lucid-2016" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="mens-walter" data-archive-card data-exhibit-house="">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Мужской жакет Вальтера ван Бейрендонка" data-open-exhibit data-id="mens-walter"><img src="assets/img/mens-walter.webp" width="500" height="667" alt="Мужской жакет Вальтера ван Бейрендонка" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">2017</p><h2>Мужской жакет Вальтера ван Бейрендонка</h2>
+        <p>Полиэстер полотняного переплетения</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Оливковый жакет Вальтера ван Бейрендонка меняет привычные пропорции мужского пиджака. Два ракурса помогают увидеть, как ткань собирается в объём.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="mens-walter">Детали</button><button type="button" class="button button--outline" data-save data-id="mens-walter" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="iris-syntopia" data-archive-card data-exhibit-house="iris">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Syntopia, образ № 7" data-open-exhibit data-id="iris-syntopia"><img src="assets/img/iris-syntopia.webp" width="500" height="889" alt="Syntopia, образ № 7, Ирис ван Херпен" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">осень–зима 2018/19</p><h2>Syntopia, образ № 7</h2>
+        <p>Полиэстер, Mylar, органза и тюль</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Образ № 7 из коллекции Syntopia осень–зима 2018/19. Многослойная конструкция образует выступающие плоскости вокруг тела.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="iris-syntopia">Детали</button><button type="button" class="button button--outline" data-save data-id="iris-syntopia" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="chanel-wedding-2018" data-archive-card data-exhibit-house="chanel">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Свадебный брючный ансамбль Chanel" data-open-exhibit data-id="chanel-wedding-2018"><img src="assets/img/chanel-wedding-2018.webp" width="905" height="1150" alt="Свадебный брючный ансамбль Chanel" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">Весна–лето 2018</p><h2>Свадебный брючный ансамбль Chanel</h2>
+        <p>Белая костюмная ткань и украшение из перьев</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>В финале показа Карл Лагерфельд предложил свадебный ансамбль с брюками, жилетом и длинной отделкой из перьев.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="chanel-wedding-2018">Детали</button><button type="button" class="button button--outline" data-save data-id="chanel-wedding-2018" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="chanel-lesage-2019" data-archive-card data-exhibit-house="chanel">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Ансамбль Chanel с вышивкой Lesage" data-open-exhibit data-id="chanel-lesage-2019"><img src="assets/img/chanel-lesage-2019.webp" width="920" height="655" alt="Ансамбль Chanel с вышивкой Lesage" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">Весна–лето 2019</p><h2>Ансамбль Chanel с вышивкой Lesage</h2>
+        <p>Жакет с вышивкой Lesage и юбка со страусиными перьями Lemarié</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>В ансамбле № 69 Карл Лагерфельд перенёс орнамент французского комода XVIII века на жакет Chanel.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="chanel-lesage-2019">Детали</button><button type="button" class="button button--outline" data-save data-id="chanel-lesage-2019" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="iris-hypnosis-2019" data-archive-card data-exhibit-house="iris">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Платье Hypnosis, образ № 12" data-open-exhibit data-id="iris-hypnosis-2019"><img src="assets/img/iris-hypnosis-2019.webp" width="727" height="1150" alt="Платье Hypnosis, образ № 12" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">осень–зима 2019/20</p><h2>Платье Hypnosis, образ № 12</h2>
+        <p>Полупрозрачная основа и слои фигурно вырезанных полос</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Образ № 12 входит в кутюрную коллекцию Hypnosis, показанную в Париже в июле 2019 года.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="iris-hypnosis-2019">Детали</button><button type="button" class="button button--outline" data-save data-id="iris-hypnosis-2019" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="iris-hydromedusa-2020" data-archive-card data-exhibit-house="iris">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Hydromedusa, Iris van Herpen" data-open-exhibit data-id="iris-hydromedusa-2020"><img src="assets/img/iris-hydromedusa-2020.webp" width="690" height="1150" alt="Hydromedusa, Iris van Herpen" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">весна–лето 2020</p><h2>Hydromedusa, Iris van Herpen</h2>
+        <p>Органза с цифровым рисунком и фигурно вырезанные элементы</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Hydromedusa из коллекции Sensory Seas исследует движение морских организмов.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="iris-hydromedusa-2020">Детали</button><button type="button" class="button button--outline" data-save data-id="iris-hydromedusa-2020" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="iris-nautiloid-2020" data-archive-card data-exhibit-house="iris">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Nautiloid, Iris van Herpen" data-open-exhibit data-id="iris-nautiloid-2020"><img src="assets/img/iris-nautiloid-2020.webp" width="862" height="1150" alt="Nautiloid, Iris van Herpen" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">весна–лето 2020</p><h2>Nautiloid, Iris van Herpen</h2>
+        <p>Сетка из шёлка и хлопка, шёлковая органза и прозрачный PETG</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Платье Nautiloid входит в кутюрную коллекцию Sensory Seas 2020 года.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="iris-nautiloid-2020">Детали</button><button type="button" class="button button--outline" data-save data-id="iris-nautiloid-2020" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="iris-physalia-2020" data-archive-card data-exhibit-house="iris">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Physalia, Iris van Herpen" data-open-exhibit data-id="iris-physalia-2020"><img src="assets/img/iris-physalia-2020.webp" width="862" height="1150" alt="Physalia, Iris van Herpen" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">весна–лето 2020</p><h2>Physalia, Iris van Herpen</h2>
+        <p>Шёлк, органза и тюль</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Модель Physalia относится к коллекции Sensory Seas весна–лето 2020 года.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="iris-physalia-2020">Детали</button><button type="button" class="button button--outline" data-save data-id="iris-physalia-2020" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="thom-browne-2026" data-archive-card data-exhibit-house="thom-browne">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Фрак Thom Browne для Дуэйна Джонсона" data-open-exhibit data-id="thom-browne-2026"><img src="assets/img/mens-fashion-2026.webp" width="715" height="1050" alt="Дуэйн Джонсон в индивидуальном фраке Thom Browne, вид со спины" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">4 мая 2026</p><h2>Фрак Thom Browne для Дуэйна Джонсона</h2>
+        <p>Мохер, шёлковые ленты и шёлковый фай</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Thom Browne создал этот вечерний костюм по индивидуальному заказу Дуэйна Джонсона для Met Gala 2026. Чёрный фрак украшен рельефной аппликацией, а плиссированная юбка надета поверх брюк.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="thom-browne-2026">Детали</button><button type="button" class="button button--outline" data-save data-id="thom-browne-2026" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="schiaparelli-2026" data-archive-card data-exhibit-house="schiaparelli">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Платье Schiaparelli Haute Couture для Беллы Хадид" data-open-exhibit data-id="schiaparelli-2026"><img src="assets/img/womens-couture-2026.webp" width="432" height="624" alt="Белла Хадид в платье Schiaparelli Haute Couture в Каннах. Вид сбоку" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">20 мая 2026</p><h2>Платье Schiaparelli Haute Couture для Беллы Хадид</h2>
+        <p>Вышитые шнуры и закрепляющие нити</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Дэниел Роузберри разработал вечернее платье Schiaparelli Haute Couture для Беллы Хадид. Кружевной эффект создан вышивкой, а ярусный шлейф расширяется книзу.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="schiaparelli-2026">Детали</button><button type="button" class="button button--outline" data-save data-id="schiaparelli-2026" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="iris-airo-2026" data-archive-card data-exhibit-house="iris">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Airo для Эйлин Гу, Iris van Herpen" data-open-exhibit data-id="iris-airo-2026"><img src="assets/img/iris-airo-2026.webp" width="776" height="1150" alt="Airo для Эйлин Гу, Iris van Herpen" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">4 мая 2026</p><h2>Airo для Эйлин Гу, Iris van Herpen</h2>
+        <p>Переливчатые стеклянные сферы</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Платье Airo сделали для Эйлин Гу к Met Gala 2026 в сотрудничестве с дуэтом A.A.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="iris-airo-2026">Детали</button><button type="button" class="button button--outline" data-save data-id="iris-airo-2026" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="thom-browne-skepta-2026" data-archive-card data-exhibit-house="thom-browne">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Вышитый комбинезон Thom Browne для Skepta" data-open-exhibit data-id="thom-browne-skepta-2026"><img src="assets/img/thom-browne-skepta-2026.webp" width="714" height="1050" alt="Skepta в вышитом комбинезоне Thom Browne на Met Gala, вид со спины" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">4 мая 2026</p><h2>Вышитый комбинезон Thom Browne для Skepta</h2>
+        <p>Светлая ткань и чёрная вышивальная нить</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Thom Browne сшил для музыканта Skepta светлый комбинезон с вышивкой по мотивам его татуировок. На спине виден парусник, на рукавах и брюках рисунок продолжается отдельными чёрными мотивами.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="thom-browne-skepta-2026">Детали</button><button type="button" class="button button--outline" data-save data-id="thom-browne-skepta-2026" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="dior-jisoo-2026" data-archive-card data-exhibit-house="dior">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Розовое платье Dior для Джису" data-open-exhibit data-id="dior-jisoo-2026"><img src="assets/img/dior-jisoo-2026.webp" width="500" height="719" alt="Джису в розовом платье Dior с цветочной вышивкой на Met Gala" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">4 мая 2026</p><h2>Розовое платье Dior для Джису</h2>
+        <p>Газар, вышивка и объёмные цветы из ткани</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>Джонатан Андерсон создал для Джису розовое платье Dior к Met Gala. На драпированном газаре вышит сад, а объёмные цветы на лифе продолжают этот рисунок.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="dior-jisoo-2026">Детали</button><button type="button" class="button button--outline" data-save data-id="dior-jisoo-2026" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="armani-leclerc-2026" data-archive-card data-exhibit-house="giorgio-armani">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Смокинг Giorgio Armani Шарля Леклера" data-open-exhibit data-id="armani-leclerc-2026"><img src="assets/img/armani-leclerc-2026.webp" width="787" height="1050" alt="Шарль Леклер в смокинге Giorgio Armani на Каннском кинофестивале" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">13 мая 2026</p><h2>Смокинг Giorgio Armani Шарля Леклера</h2>
+        <p>Тёмная костюмная ткань, гладкая отделка лацканов</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>На премьере фильма «Жизнь женщины» в Каннах Шарль Леклер появился в смокинге Giorgio Armani. Шалевые лацканы обрамляют белую сорочку и чёрный галстук-бабочку.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="armani-leclerc-2026">Детали</button><button type="button" class="button button--outline" data-save data-id="armani-leclerc-2026" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article><article class="exhibit-card surface-card" id="miss-sohee-stone-2026" data-archive-card data-exhibit-house="miss-sohee">
+      <button class="exhibit-card__image" type="button" aria-label="Рассмотреть: Платье с накидкой Miss Sohee для Шэрон Стоун" data-open-exhibit data-id="miss-sohee-stone-2026"><img src="assets/img/miss-sohee-stone-2026.webp" width="1050" height="700" alt="Шэрон Стоун в платье и накидке Miss Sohee на премьере Fjord в Каннах" decoding="async" loading="lazy"></button>
+      <div class="card-copy">
+        <p class="eyebrow">18 мая 2026</p><h2>Платье с накидкой Miss Sohee для Шэрон Стоун</h2>
+        <p>Тёмная основа, бисерная и кристальная отделка</p>
+        <p class="exhibit-card__summary" data-exhibit-summary>На премьере Fjord в Каннах Шэрон Стоун появилась в вышитом платье и накидке Miss Sohee Haute Couture. Россыпь блестящих элементов плотнее на краях лифа и накидки.</p>
+        <div class="card-actions"><button type="button" class="button button--quiet" data-open-exhibit data-id="miss-sohee-stone-2026">Детали</button><button type="button" class="button button--outline" data-save data-id="miss-sohee-stone-2026" aria-pressed="false">Сохранить</button></div>
+      </div>
+    </article></div>
+      <div class="empty-state" data-archive-empty hidden><h2>Экспонаты не найдены</h2><p>Попробуйте другой запрос или сбросьте фильтры.</p></div>
+    </section>
+    <section class="section wrap garment-guide" id="garment-guide" aria-labelledby="garment-guide-title">
+      <div class="section-heading"><h2 id="garment-guide-title">Виды одежды</h2><p>Чем отличаются вещи по назначению, крою и посадке. У каждого вида есть пример из архива, выставки или музейной коллекции.</p></div>
+      <p class="garment-guide__note">Эти названия описывают виды одежды. Статус haute couture во Франции связан с работой признанных домов и созданием моделей по меркам клиента. Придворные наряды, портреты и мужские подиумные образы показывают исторический контекст выставки. <a class="text-link" href="https://www.fhcm.paris/en/our-history">История haute couture на FHCM</a>.</p>
+      <div class="garment-guide__actions"><a class="text-link" href="atelier.html#atelier-anatomy">Разобрать крой и детали в «Ателье»</a></div>
+      <div class="editorial-grid garment-guide__grid"><article class="garment-card surface-card">
+        <div class="card-copy"><h3>Вечернее и бальное платье</h3><p>Вечернее платье предназначено для торжественного выхода. Бальное — один из его вариантов, рассчитанный на движение в зале. Длинный подол, шлейф, пышная юбка или более узкий крой меняют то, как платье выглядит при ходьбе и повороте.</p>
+        <div class="card-actions"><a class="text-link" href="#worth-evening" data-open-exhibit data-id="worth-evening">Вечернее платье Worth</a></div></div>
+      </article><article class="garment-card surface-card">
+        <div class="card-copy"><h3>Коктейльное платье</h3><p>Одежда для раннего вечера и приёма. Обычно у такого платья подол короче, чем у бального. Выразительность создают точная посадка, драпировка или контраст матовой и блестящей ткани.</p>
+        <div class="card-actions"><a class="text-link" href="https://www.metmuseum.org/art/collection/search/158588">Коктейльное платье Dior в The Met</a></div></div>
+      </article><article class="garment-card surface-card">
+        <div class="card-copy"><h3>Свадебное платье</h3><p>Платье для свадебной церемонии. Длину шлейфа, подвижность рукавов и расположение отделки выбирают с учётом того, как человек будет идти, сидеть и поворачиваться. Бархат, кружево и атлас дают разные по весу и фактуре решения.</p>
+        <div class="card-actions"><a class="text-link" href="#chanel-wedding" data-open-exhibit data-id="chanel-wedding">Свадебное платье Chanel</a></div></div>
+      </article><article class="garment-card surface-card">
+        <div class="card-copy"><h3>Костюм и жакет</h3><p>Костюм складывается из согласованных предметов, например жакета и юбки либо пиджака и брюк. Жакет сам по себе меняет пропорции верхней части фигуры. В костюме Bar его форма продолжается в объёме юбки.</p>
+        <div class="card-actions"><a class="text-link" href="#dior-bar" data-open-exhibit data-id="dior-bar">Костюм Bar, Dior</a></div></div>
+      </article><article class="garment-card surface-card">
+        <div class="card-copy"><h3>Пальто, накидка и платье-пальто</h3><p>Пальто закрывает корпус и руки, а накидка часто держится на плечах и оставляет рукам больше свободы. Платье-пальто использует признаки верхней одежды, например борт и застёжку, в конструкции платья.</p>
+        <div class="card-actions"><a class="text-link" href="#dior-galliano" data-open-exhibit data-id="dior-galliano">Платье-пальто Dior</a></div></div>
+      </article><article class="garment-card surface-card">
+        <div class="card-copy"><h3>Фрак</h3><p>У фрака короткий перед и длинные фалды сзади. Такой крой разделяет образ на две линии, которые хорошо заметны в профиль. Пропорции раскрываются вместе с жилетом и брюками.</p>
+        <div class="card-actions"><a class="text-link" href="#mens-tailcoat" data-open-exhibit data-id="mens-tailcoat">Британский фрак около 1833 года</a></div></div>
+      </article><article class="garment-card surface-card">
+        <div class="card-copy"><h3>Смокинг</h3><p>Так называют вечерний пиджак или весь комплект с брюками. Характерный признак — лацканы с отделкой, часто из атласа. Сен-Лоран перенёс визуальный язык мужского смокинга в женский гардероб.</p>
+        <div class="card-actions"><a class="text-link" href="#ysl-smoking" data-open-exhibit data-id="ysl-smoking">Смокинг Saint Laurent</a></div></div>
+      </article><article class="garment-card surface-card">
+        <div class="card-copy"><h3>Кафтан и придворное облачение</h3><p>Церемониальные комплекты различаются от двора к двору. В российском примере отдельный камзол виден под кафтаном. У императорского облачения Цин другое устройство рукавов и распределение узора, поэтому эти наряды интересно сопоставить.</p>
+        <div class="card-actions"><a class="text-link" href="#peter-court" data-open-exhibit data-id="peter-court">Кафтан и камзол Петра I</a></div></div>
+      </article><article class="garment-card surface-card">
+        <div class="card-copy"><h3>Лиф, корсет и бюстье</h3><p>Лиф — верхняя часть платья или отдельная деталь комплекта. Корсет поддерживает или формирует корпус, а бюстье обычно оставляет плечи открытыми и может быть самостоятельным верхом. Изнутри могут быть видны укрепления и швы, которые держат форму.</p>
+        <div class="card-actions"><a class="text-link" href="news.html#galliera-volume">Внутренняя конструкция платья Grès</a></div></div>
+      </article><article class="garment-card surface-card">
+        <div class="card-copy"><h3>Скульптурный топ и подиумное платье</h3><p>Выразительный объём может держаться на свойствах материала, каркасе или жёстких деталях. В экспериментальном крое ткань и конструкция формируют пространство вокруг фигуры. Топ Ирис ван Херпен показывает, как для этого используется 3D-печать.</p>
+        <div class="card-actions"><a class="text-link" href="#iris-printed" data-open-exhibit data-id="iris-printed">Скульптурный топ Ирис ван Херпен</a></div></div>
+      </article></div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer__inside">
+      <div><a class="footer__brand" href="index.html">Мир высокой моды</a><p>Учебная цифровая выставка о кутюре.</p></div>
+      <nav aria-label="Разделы сайта"><a href="index.html">Выставка</a><a href="history.html">История</a><a href="houses.html">Дома моды</a><a href="atelier.html">Ателье</a><a href="archive.html" aria-current="page">Архив</a><a href="news.html">Новости</a><a href="collection.html">Подборка</a><a href="sources.html">О проекте</a><a href="sources.html#image-credits">Авторы изображений</a></nav>
+    </div>
+  </footer>
+  <p class="visually-hidden" role="status" data-site-status></p>
+  <dialog class="exhibit-dialog" aria-labelledby="dialog-title" data-exhibit-dialog>
+    <form method="dialog" class="exhibit-dialog__close"><button type="submit" class="button button--outline" autofocus>Закрыть</button></form>
+    <div class="exhibit-dialog__grid">
+      <figure><img src="assets/monogram.png" alt="" sizes="(max-width: 640px) 90vw, 35vw"><div class="exhibit-dialog__views" hidden data-dialog-views aria-label="Ракурсы экспоната"></div></figure>
+      <div class="exhibit-dialog__copy">
+        <p class="eyebrow" data-dialog-era></p><h2 id="dialog-title" data-dialog-title></h2>
+        <p class="exhibit-dialog__material" data-dialog-material></p>
+        <div class="exhibit-dialog__notes">
+          <div><h3>Эпоха и назначение</h3><p data-dialog-context></p></div>
+          <div><h3>Крой и материалы</h3><p data-dialog-construction></p></div>
+          <div><h3>Что рассмотреть</h3><p data-dialog-detail></p></div>
+        </div>
+        <p class="muted" data-dialog-credit></p>
+        <div class="card-actions"><a class="text-link" data-dialog-source>Источник фотографии</a><a class="text-link" data-dialog-reference hidden></a><a class="text-link" data-dialog-anatomy hidden>Разобрать крой в «Анатомии одежды»</a><button type="button" class="button button--outline" data-save aria-pressed="false">Сохранить</button></div>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
